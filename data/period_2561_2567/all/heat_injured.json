@@ -1,12 +1,12 @@
 {
   "metric_key": "heat_injured",
-  "metric_label": "Heat-Related Injured",
+  "metric_label": "จำนวนผู้ได้รับบาดเจ็บจากความร้อน",
   "period_key": "period_2561_2567",
-  "period_label": "2561–2567 average",
-  "unit_label": "Annual injuries",
+  "period_label": "ค่าเฉลี่ยปี 2561–2567",
+  "unit_label": "คนต่อปี",
   "source_mode": "average_window",
   "unit_metadata": {
-    "primary_unit": "Annual injuries",
+    "primary_unit": "คนต่อปี",
     "is_rate": false,
     "is_normalized_score": false
   },
@@ -14,7 +14,7 @@
     "min": 0.0,
     "max": 0.42857142857142855,
     "display_min": "0",
-    "display_max": "0.428571",
+    "display_max": "0.43",
     "color_scheme": "OrRd"
   },
   "records": [
@@ -25,7 +25,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -36,7 +36,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -47,7 +47,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -58,7 +58,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -69,7 +69,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -80,7 +80,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -91,7 +91,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -102,7 +102,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -113,7 +113,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -124,7 +124,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -135,7 +135,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -146,7 +146,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -157,7 +157,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -168,7 +168,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -179,7 +179,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -190,7 +190,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -201,7 +201,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -212,7 +212,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -223,7 +223,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -234,7 +234,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -245,7 +245,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -256,7 +256,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -267,7 +267,7 @@
       "raw_value": 0.42857142857142855,
       "normalized_score": null,
       "value": 0.42857142857142855,
-      "display_value": "0.4286",
+      "display_value": "0.43",
       "rank_desc": 1,
       "normalized_value": null
     },
@@ -278,7 +278,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -289,7 +289,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -300,7 +300,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -311,7 +311,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -322,7 +322,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -333,7 +333,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -344,7 +344,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -355,7 +355,7 @@
       "raw_value": 0.42857142857142855,
       "normalized_score": null,
       "value": 0.42857142857142855,
-      "display_value": "0.4286",
+      "display_value": "0.43",
       "rank_desc": 1,
       "normalized_value": null
     },
@@ -366,7 +366,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -377,7 +377,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -388,7 +388,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -399,7 +399,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -410,7 +410,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -421,7 +421,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -432,7 +432,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -443,7 +443,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -454,7 +454,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -465,7 +465,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -476,7 +476,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     },
@@ -487,7 +487,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -498,7 +498,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -509,7 +509,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -520,7 +520,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -531,7 +531,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -542,7 +542,7 @@
       "raw_value": 0.2857142857142857,
       "normalized_score": null,
       "value": 0.2857142857142857,
-      "display_value": "0.2857",
+      "display_value": "0.29",
       "rank_desc": 3,
       "normalized_value": null
     },
@@ -553,7 +553,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -564,7 +564,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -575,7 +575,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -586,7 +586,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -597,7 +597,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -608,7 +608,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -619,7 +619,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -630,7 +630,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -641,7 +641,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -652,7 +652,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -663,7 +663,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -674,7 +674,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -685,7 +685,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -696,7 +696,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -707,7 +707,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -718,7 +718,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -729,7 +729,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -740,7 +740,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -751,7 +751,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -762,7 +762,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -773,7 +773,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -784,7 +784,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -795,7 +795,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -806,7 +806,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -817,7 +817,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -828,7 +828,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -839,7 +839,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -850,7 +850,7 @@
       "raw_value": 0.0,
       "normalized_score": null,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 12,
       "normalized_value": null
     },
@@ -861,7 +861,7 @@
       "raw_value": 0.14285714285714285,
       "normalized_score": null,
       "value": 0.14285714285714285,
-      "display_value": "0.1429",
+      "display_value": "0.14",
       "rank_desc": 4,
       "normalized_value": null
     }
@@ -872,7 +872,7 @@
         "province_code": "25",
         "province_name_th": "ปราจีนบุรี",
         "value": 0.42857142857142855,
-        "display_value": "0.4286",
+        "display_value": "0.43",
         "rank_desc": 1,
         "province_name_en": null
       },
@@ -880,7 +880,7 @@
         "province_code": "60",
         "province_name_th": "นครสวรรค์",
         "value": 0.42857142857142855,
-        "display_value": "0.4286",
+        "display_value": "0.43",
         "rank_desc": 1,
         "province_name_en": null
       },
@@ -888,7 +888,7 @@
         "province_code": "45",
         "province_name_th": "ร้อยเอ็ด",
         "value": 0.2857142857142857,
-        "display_value": "0.2857",
+        "display_value": "0.29",
         "rank_desc": 3,
         "province_name_en": null
       },
@@ -896,7 +896,7 @@
         "province_code": "12",
         "province_name_th": "นนทบุรี",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -904,7 +904,7 @@
         "province_code": "18",
         "province_name_th": "ชัยนาท",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -912,7 +912,7 @@
         "province_code": "20",
         "province_name_th": "ชลบุรี",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -920,7 +920,7 @@
         "province_code": "31",
         "province_name_th": "บุรีรัมย์",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -928,7 +928,7 @@
         "province_code": "34",
         "province_name_th": "อุบลราชธานี",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -936,7 +936,7 @@
         "province_code": "48",
         "province_name_th": "นครพนม",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       },
@@ -944,7 +944,7 @@
         "province_code": "63",
         "province_name_th": "ตาก",
         "value": 0.14285714285714285,
-        "display_value": "0.1429",
+        "display_value": "0.14",
         "rank_desc": 4,
         "province_name_en": null
       }
@@ -954,7 +954,7 @@
         "province_code": "10",
         "province_name_th": "กรุงเทพมหานคร",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -962,7 +962,7 @@
         "province_code": "11",
         "province_name_th": "สมุทรปราการ",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -970,7 +970,7 @@
         "province_code": "13",
         "province_name_th": "ปทุมธานี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -978,7 +978,7 @@
         "province_code": "14",
         "province_name_th": "พระนครศรีอยุธยา",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -986,7 +986,7 @@
         "province_code": "15",
         "province_name_th": "อ่างทอง",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -994,7 +994,7 @@
         "province_code": "16",
         "province_name_th": "ลพบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -1002,7 +1002,7 @@
         "province_code": "17",
         "province_name_th": "สิงห์บุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -1010,7 +1010,7 @@
         "province_code": "19",
         "province_name_th": "สระบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -1018,7 +1018,7 @@
         "province_code": "21",
         "province_name_th": "ระยอง",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       },
@@ -1026,7 +1026,7 @@
         "province_code": "22",
         "province_name_th": "จันทบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 12,
         "province_name_en": null
       }

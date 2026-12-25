@@ -1,9 +1,9 @@
 {
   "metric_key": "tambon_affected_people",
-  "metric_label": "Tambon Affected People",
+  "metric_label": "จำนวนผู้ได้รับผลกระทบ",
   "period_key": "period_2561_2567",
-  "period_label": "2561–2567 average",
-  "unit_label": "Annual people",
+  "period_label": "ค่าเฉลี่ยปี 2561–2567",
+  "unit_label": "คนต่อปี",
   "source_mode": "average_window",
   "records": [
     {
@@ -13,7 +13,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 7020.968342458934,
-      "display_value": "7020.968342"
+      "display_value": "7,021"
     },
     {
       "subdistrict_code": "570904",
@@ -22,7 +22,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 151.41245487364617,
-      "display_value": "151.412455"
+      "display_value": "151"
     },
     {
       "subdistrict_code": "571005",
@@ -31,7 +31,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 91.12475378997455,
-      "display_value": "91.124754"
+      "display_value": "91"
     },
     {
       "subdistrict_code": "571002",
@@ -40,7 +40,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 82.03214285714286,
-      "display_value": "82.032143"
+      "display_value": "82"
     },
     {
       "subdistrict_code": "571202",
@@ -49,7 +49,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 77.79678068410463,
-      "display_value": "77.796781"
+      "display_value": "78"
     },
     {
       "subdistrict_code": "571204",
@@ -58,7 +58,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 67.51913746630728,
-      "display_value": "67.519137"
+      "display_value": "68"
     },
     {
       "subdistrict_code": "570602",
@@ -67,7 +67,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 54.27888177837656,
-      "display_value": "54.278882"
+      "display_value": "54"
     },
     {
       "subdistrict_code": "500503",
@@ -76,7 +76,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 28.451673443853615,
-      "display_value": "28.451673"
+      "display_value": "28"
     },
     {
       "subdistrict_code": "570404",
@@ -85,7 +85,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 27.14707054603428,
-      "display_value": "27.147071"
+      "display_value": "27"
     },
     {
       "subdistrict_code": "570405",
@@ -94,7 +94,7 @@
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "value": 23.325320512820515,
-      "display_value": "23.325321"
+      "display_value": "23"
     },
     {
       "subdistrict_code": "502501",
@@ -102,8 +102,8 @@
       "district_name_th": "กัลยาณิวัฒนา",
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
     },
     {
       "subdistrict_code": "502502",
@@ -111,8 +111,8 @@
       "district_name_th": "กัลยาณิวัฒนา",
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
     }
   ],
   "rankings": {
@@ -121,7 +121,7 @@
         "subdistrict_code": "502503",
         "subdistrict_name_th": "แจ่มหลวง",
         "value": 7020.968342458934,
-        "display_value": "7020.968342",
+        "display_value": "7,021",
         "rank_desc": 1,
         "province_name_th": "เชียงใหม่"
       },
@@ -129,7 +129,7 @@
         "subdistrict_code": "570904",
         "subdistrict_name_th": "โป่งผา",
         "value": 151.41245487364617,
-        "display_value": "151.412455",
+        "display_value": "151",
         "rank_desc": 2,
         "province_name_th": "เชียงราย"
       },
@@ -137,7 +137,7 @@
         "subdistrict_code": "571005",
         "subdistrict_name_th": "ท่าก๊อ",
         "value": 91.12475378997455,
-        "display_value": "91.124754",
+        "display_value": "91",
         "rank_desc": 3,
         "province_name_th": "เชียงราย"
       },
@@ -145,7 +145,7 @@
         "subdistrict_code": "571002",
         "subdistrict_name_th": "ป่าแดด",
         "value": 82.03214285714286,
-        "display_value": "82.032143",
+        "display_value": "82",
         "rank_desc": 4,
         "province_name_th": "เชียงราย"
       },
@@ -153,7 +153,7 @@
         "subdistrict_code": "571202",
         "subdistrict_name_th": "แม่ต๋ำ",
         "value": 77.79678068410463,
-        "display_value": "77.796781",
+        "display_value": "78",
         "rank_desc": 5,
         "province_name_th": "เชียงราย"
       },
@@ -161,7 +161,7 @@
         "subdistrict_code": "571204",
         "subdistrict_name_th": "เม็งราย",
         "value": 67.51913746630728,
-        "display_value": "67.519137",
+        "display_value": "68",
         "rank_desc": 6,
         "province_name_th": "เชียงราย"
       },
@@ -169,7 +169,7 @@
         "subdistrict_code": "570602",
         "subdistrict_name_th": "ป่าแงะ",
         "value": 54.27888177837656,
-        "display_value": "54.278882",
+        "display_value": "54",
         "rank_desc": 7,
         "province_name_th": "เชียงราย"
       },
@@ -177,7 +177,7 @@
         "subdistrict_code": "500503",
         "subdistrict_name_th": "ลวงเหนือ",
         "value": 28.451673443853615,
-        "display_value": "28.451673",
+        "display_value": "28",
         "rank_desc": 8,
         "province_name_th": "เชียงใหม่"
       },
@@ -185,7 +185,7 @@
         "subdistrict_code": "570404",
         "subdistrict_name_th": "แม่ลอย",
         "value": 27.14707054603428,
-        "display_value": "27.147071",
+        "display_value": "27",
         "rank_desc": 9,
         "province_name_th": "เชียงราย"
       },
@@ -193,33 +193,17 @@
         "subdistrict_code": "570405",
         "subdistrict_name_th": "เชียงเคี่ยน",
         "value": 23.325320512820515,
-        "display_value": "23.325321",
+        "display_value": "23",
         "rank_desc": 10,
         "province_name_th": "เชียงราย"
       }
     ],
     "national_bottom_10": [
       {
-        "subdistrict_code": "502501",
-        "subdistrict_name_th": "บ้านจันทร์",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 11,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
-        "subdistrict_code": "502502",
-        "subdistrict_name_th": "แม่แดด",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 11,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
         "subdistrict_code": "570405",
         "subdistrict_name_th": "เชียงเคี่ยน",
         "value": 23.325320512820515,
-        "display_value": "23.325321",
+        "display_value": "23",
         "rank_desc": 10,
         "province_name_th": "เชียงราย"
       },
@@ -227,7 +211,7 @@
         "subdistrict_code": "570404",
         "subdistrict_name_th": "แม่ลอย",
         "value": 27.14707054603428,
-        "display_value": "27.147071",
+        "display_value": "27",
         "rank_desc": 9,
         "province_name_th": "เชียงราย"
       },
@@ -235,7 +219,7 @@
         "subdistrict_code": "500503",
         "subdistrict_name_th": "ลวงเหนือ",
         "value": 28.451673443853615,
-        "display_value": "28.451673",
+        "display_value": "28",
         "rank_desc": 8,
         "province_name_th": "เชียงใหม่"
       },
@@ -243,7 +227,7 @@
         "subdistrict_code": "570602",
         "subdistrict_name_th": "ป่าแงะ",
         "value": 54.27888177837656,
-        "display_value": "54.278882",
+        "display_value": "54",
         "rank_desc": 7,
         "province_name_th": "เชียงราย"
       },
@@ -251,7 +235,7 @@
         "subdistrict_code": "571204",
         "subdistrict_name_th": "เม็งราย",
         "value": 67.51913746630728,
-        "display_value": "67.519137",
+        "display_value": "68",
         "rank_desc": 6,
         "province_name_th": "เชียงราย"
       },
@@ -259,7 +243,7 @@
         "subdistrict_code": "571202",
         "subdistrict_name_th": "แม่ต๋ำ",
         "value": 77.79678068410463,
-        "display_value": "77.796781",
+        "display_value": "78",
         "rank_desc": 5,
         "province_name_th": "เชียงราย"
       },
@@ -267,7 +251,7 @@
         "subdistrict_code": "571002",
         "subdistrict_name_th": "ป่าแดด",
         "value": 82.03214285714286,
-        "display_value": "82.032143",
+        "display_value": "82",
         "rank_desc": 4,
         "province_name_th": "เชียงราย"
       },
@@ -275,9 +259,25 @@
         "subdistrict_code": "571005",
         "subdistrict_name_th": "ท่าก๊อ",
         "value": 91.12475378997455,
-        "display_value": "91.124754",
+        "display_value": "91",
         "rank_desc": 3,
         "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "570904",
+        "subdistrict_name_th": "โป่งผา",
+        "value": 151.41245487364617,
+        "display_value": "151",
+        "rank_desc": 2,
+        "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "502503",
+        "subdistrict_name_th": "แจ่มหลวง",
+        "value": 7020.968342458934,
+        "display_value": "7,021",
+        "rank_desc": 1,
+        "province_name_th": "เชียงใหม่"
       }
     ]
   }

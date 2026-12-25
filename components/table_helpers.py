@@ -18,7 +18,12 @@ def _rank_frame(rows: Iterable[Mapping[str, object]]) -> pd.DataFrame:
     return frame[["rank", "thai_name", "value"]].copy()
 
 
-def render_rank_table(rows: Iterable[Mapping[str, object]], empty_text: str = "No data") -> None:
+def render_rank_table(
+    rows: Iterable[Mapping[str, object]],
+    empty_text: str = "ไม่มีข้อมูล",
+    area_label: str = "พื้นที่",
+    value_label: str = "ค่า",
+) -> None:
     frame = _rank_frame(rows)
     if frame.empty:
         st.info(empty_text)
@@ -31,9 +36,9 @@ def render_rank_table(rows: Iterable[Mapping[str, object]], empty_text: str = "N
         hide_index=True,
         use_container_width=True,
         column_config={
-            "rank": st.column_config.TextColumn("Rank", width="small"),
-            "thai_name": st.column_config.TextColumn("Thai name", width="large"),
-            "value": st.column_config.TextColumn("Value", width="medium"),
+            "rank": st.column_config.TextColumn("อันดับ", width="small"),
+            "thai_name": st.column_config.TextColumn(area_label),
+            "value": st.column_config.TextColumn(value_label),
         },
     )
 

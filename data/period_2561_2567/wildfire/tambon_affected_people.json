@@ -1,9 +1,9 @@
 {
   "metric_key": "tambon_affected_people",
-  "metric_label": "Tambon Affected People",
+  "metric_label": "จำนวนผู้ได้รับผลกระทบ",
   "period_key": "period_2561_2567",
-  "period_label": "2561–2567 average",
-  "unit_label": "Annual people",
+  "period_label": "ค่าเฉลี่ยปี 2561–2567",
+  "unit_label": "คนต่อปี",
   "source_mode": "average_window",
   "records": [
     {
@@ -13,7 +13,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 12177.31799551234,
-      "display_value": "12177.317996"
+      "display_value": "12,177"
     },
     {
       "subdistrict_code": "500901",
@@ -22,7 +22,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 9863.928204843369,
-      "display_value": "9863.928205"
+      "display_value": "9,864"
     },
     {
       "subdistrict_code": "502001",
@@ -31,7 +31,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 6102.1839964987785,
-      "display_value": "6102.183996"
+      "display_value": "6,102"
     },
     {
       "subdistrict_code": "501007",
@@ -40,7 +40,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 5977.275261324043,
-      "display_value": "5977.275261"
+      "display_value": "5,977"
     },
     {
       "subdistrict_code": "501111",
@@ -49,7 +49,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 4416.069017771043,
-      "display_value": "4416.069018"
+      "display_value": "4,416"
     },
     {
       "subdistrict_code": "500607",
@@ -58,7 +58,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 3363.284849437849,
-      "display_value": "3363.284849"
+      "display_value": "3,363"
     },
     {
       "subdistrict_code": "501601",
@@ -67,7 +67,7 @@
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 1203.3846233955585,
-      "display_value": "1203.384623"
+      "display_value": "1,203"
     },
     {
       "subdistrict_code": "801803",
@@ -76,7 +76,7 @@
       "province_code": "80",
       "province_name_th": "นครศรีธรรมราช",
       "value": 164.20274824993518,
-      "display_value": "164.202748"
+      "display_value": "164"
     },
     {
       "subdistrict_code": "220410",
@@ -85,7 +85,7 @@
       "province_code": "22",
       "province_name_th": "จันทบุรี",
       "value": 148.02919708029194,
-      "display_value": "148.029197"
+      "display_value": "148"
     },
     {
       "subdistrict_code": "200705",
@@ -94,7 +94,7 @@
       "province_code": "20",
       "province_name_th": "ชลบุรี",
       "value": 77.68405000857311,
-      "display_value": "77.68405"
+      "display_value": "78"
     },
     {
       "subdistrict_code": "800409",
@@ -103,7 +103,7 @@
       "province_code": "80",
       "province_name_th": "นครศรีธรรมราช",
       "value": 27.641196013289036,
-      "display_value": "27.641196"
+      "display_value": "28"
     },
     {
       "subdistrict_code": "960306",
@@ -112,7 +112,7 @@
       "province_code": "96",
       "province_name_th": "นราธิวาส",
       "value": 6.202476780185758,
-      "display_value": "6.202477"
+      "display_value": "6"
     },
     {
       "subdistrict_code": "420702",
@@ -121,7 +121,7 @@
       "province_code": "42",
       "province_name_th": "เลย",
       "value": 5.562927154525754,
-      "display_value": "5.562927"
+      "display_value": "6"
     },
     {
       "subdistrict_code": "760301",
@@ -130,7 +130,7 @@
       "province_code": "76",
       "province_name_th": "เพชรบุรี",
       "value": 2.7201061371223143,
-      "display_value": "2.720106"
+      "display_value": "3"
     },
     {
       "subdistrict_code": "420403",
@@ -139,7 +139,7 @@
       "province_code": "42",
       "province_name_th": "เลย",
       "value": 1.303020767778477,
-      "display_value": "1.303021"
+      "display_value": "1"
     },
     {
       "subdistrict_code": "960406",
@@ -148,7 +148,7 @@
       "province_code": "96",
       "province_name_th": "นราธิวาส",
       "value": 1.224901359053047,
-      "display_value": "1.224901"
+      "display_value": "1"
     },
     {
       "subdistrict_code": "420706",
@@ -157,7 +157,7 @@
       "province_code": "42",
       "province_name_th": "เลย",
       "value": 1.061647895672792,
-      "display_value": "1.061648"
+      "display_value": "1"
     },
     {
       "subdistrict_code": "420405",
@@ -166,7 +166,7 @@
       "province_code": "42",
       "province_name_th": "เลย",
       "value": 0.8132707628505947,
-      "display_value": "0.813271"
+      "display_value": "0.81"
     },
     {
       "subdistrict_code": "490702",
@@ -175,7 +175,7 @@
       "province_code": "49",
       "province_name_th": "มุกดาหาร",
       "value": 0.38404783106475004,
-      "display_value": "0.384048"
+      "display_value": "0.38"
     },
     {
       "subdistrict_code": "220703",
@@ -184,7 +184,7 @@
       "province_code": "22",
       "province_name_th": "จันทบุรี",
       "value": 0.3650066565877654,
-      "display_value": "0.365007"
+      "display_value": "0.37"
     },
     {
       "subdistrict_code": "801401",
@@ -193,7 +193,7 @@
       "province_code": "80",
       "province_name_th": "นครศรีธรรมราช",
       "value": 0.2751715842354773,
-      "display_value": "0.275172"
+      "display_value": "0.28"
     },
     {
       "subdistrict_code": "820603",
@@ -202,52 +202,7 @@
       "province_code": "82",
       "province_name_th": "พังงา",
       "value": 0.2068432244345641,
-      "display_value": "0.206843"
-    },
-    {
-      "subdistrict_code": "191101",
-      "subdistrict_name_th": "มวกเหล็ก",
-      "district_name_th": "มวกเหล็ก",
-      "province_code": "19",
-      "province_name_th": "สระบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "191102",
-      "subdistrict_name_th": "มิตรภาพ",
-      "district_name_th": "มวกเหล็ก",
-      "province_code": "19",
-      "province_name_th": "สระบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "200108",
-      "subdistrict_name_th": "หนองข้างคอก",
-      "district_name_th": "เมืองชลบุรี",
-      "province_code": "20",
-      "province_name_th": "ชลบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "220409",
-      "subdistrict_name_th": "เทพนิมิต",
-      "district_name_th": "โป่งน้ำร้อน",
-      "province_code": "22",
-      "province_name_th": "จันทบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "250202",
-      "subdistrict_name_th": "เมืองเก่า",
-      "district_name_th": "กบินทร์บุรี",
-      "province_code": "25",
-      "province_name_th": "ปราจีนบุรี",
-      "value": 0.0,
-      "display_value": "0"
+      "display_value": "0.21"
     },
     {
       "subdistrict_code": "250206",
@@ -255,42 +210,6 @@
       "district_name_th": "กบินทร์บุรี",
       "province_code": "25",
       "province_name_th": "ปราจีนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "250301",
-      "subdistrict_name_th": "นาดี",
-      "district_name_th": "นาดี",
-      "province_code": "25",
-      "province_name_th": "ปราจีนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "250704",
-      "subdistrict_name_th": "หนองแสง",
-      "district_name_th": "ประจันตคาม",
-      "province_code": "25",
-      "province_name_th": "ปราจีนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "250804",
-      "subdistrict_name_th": "ท่าตูม",
-      "district_name_th": "ศรีมหาโพธิ",
-      "province_code": "25",
-      "province_name_th": "ปราจีนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "300120",
-      "subdistrict_name_th": "สุรนารี",
-      "district_name_th": "เมืองนครราชสีมา",
-      "province_code": "30",
-      "province_name_th": "นครราชสีมา",
       "value": 0.0,
       "display_value": "0"
     },
@@ -318,42 +237,6 @@
       "district_name_th": "ชุมพวง",
       "province_code": "30",
       "province_name_th": "นครราชสีมา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "302803",
-      "subdistrict_name_th": "พังเทียม",
-      "district_name_th": "พระทองคำ",
-      "province_code": "30",
-      "province_name_th": "นครราชสีมา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "340105",
-      "subdistrict_name_th": "หนองขอน",
-      "district_name_th": "เมืองอุบลราชธานี",
-      "province_code": "34",
-      "province_name_th": "อุบลราชธานี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "340111",
-      "subdistrict_name_th": "หนองบ่อ",
-      "district_name_th": "เมืองอุบลราชธานี",
-      "province_code": "34",
-      "province_name_th": "อุบลราชธานี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "340116",
-      "subdistrict_name_th": "กุดลาด",
-      "district_name_th": "เมืองอุบลราชธานี",
-      "province_code": "34",
-      "province_name_th": "อุบลราชธานี",
       "value": 0.0,
       "display_value": "0"
     },
@@ -394,488 +277,11 @@
       "display_value": "0"
     },
     {
-      "subdistrict_code": "490101",
-      "subdistrict_name_th": "มุกดาหาร",
-      "district_name_th": "เมืองมุกดาหาร",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490108",
-      "subdistrict_name_th": "นาสีนวน",
-      "district_name_th": "เมืองมุกดาหาร",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490110",
-      "subdistrict_name_th": "คำอาฮวน",
-      "district_name_th": "เมืองมุกดาหาร",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490111",
-      "subdistrict_name_th": "ดงเย็น",
-      "district_name_th": "เมืองมุกดาหาร",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490112",
-      "subdistrict_name_th": "ดงมอน",
-      "district_name_th": "เมืองมุกดาหาร",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490201",
-      "subdistrict_name_th": "นิคมคำสร้อย",
-      "district_name_th": "นิคมคำสร้อย",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490205",
-      "subdistrict_name_th": "นาอุดม",
-      "district_name_th": "นิคมคำสร้อย",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490207",
-      "subdistrict_name_th": "ร่มเกล้า",
-      "district_name_th": "นิคมคำสร้อย",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490303",
-      "subdistrict_name_th": "ป่าไร่",
-      "district_name_th": "ดอนตาล",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490304",
-      "subdistrict_name_th": "เหล่าหมี",
-      "district_name_th": "ดอนตาล",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490305",
-      "subdistrict_name_th": "บ้านบาก",
-      "district_name_th": "ดอนตาล",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490307",
-      "subdistrict_name_th": "บ้านแก้ง",
-      "district_name_th": "ดอนตาล",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490401",
-      "subdistrict_name_th": "ดงหลวง",
-      "district_name_th": "ดงหลวง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490403",
-      "subdistrict_name_th": "กกตูม",
-      "district_name_th": "ดงหลวง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490404",
-      "subdistrict_name_th": "หนองแคน",
-      "district_name_th": "ดงหลวง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490406",
-      "subdistrict_name_th": "พังแดง",
-      "district_name_th": "ดงหลวง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490504",
-      "subdistrict_name_th": "คำชะอี",
-      "district_name_th": "คำชะอี",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490506",
-      "subdistrict_name_th": "บ้านค้อ",
-      "district_name_th": "คำชะอี",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490507",
-      "subdistrict_name_th": "บ้านเหล่า",
-      "district_name_th": "คำชะอี",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490512",
-      "subdistrict_name_th": "คำบก",
-      "district_name_th": "คำชะอี",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490514",
-      "subdistrict_name_th": "น้ำเที่ยง",
-      "district_name_th": "คำชะอี",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490701",
-      "subdistrict_name_th": "หนองสูง",
-      "district_name_th": "หนองสูง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
       "subdistrict_code": "490703",
       "subdistrict_name_th": "ภูวง",
       "district_name_th": "หนองสูง",
       "province_code": "49",
       "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490704",
-      "subdistrict_name_th": "บ้านเป้า",
-      "district_name_th": "หนองสูง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490705",
-      "subdistrict_name_th": "หนองสูงใต้",
-      "district_name_th": "หนองสูง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "490706",
-      "subdistrict_name_th": "หนองสูงเหนือ",
-      "district_name_th": "หนองสูง",
-      "province_code": "49",
-      "province_name_th": "มุกดาหาร",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500401",
-      "subdistrict_name_th": "เชียงดาว",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500402",
-      "subdistrict_name_th": "เมืองนะ",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500403",
-      "subdistrict_name_th": "เมืองงาย",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500404",
-      "subdistrict_name_th": "แม่นะ",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500405",
-      "subdistrict_name_th": "เมืองคอง",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500407",
-      "subdistrict_name_th": "ทุ่งข้าวพวง",
-      "district_name_th": "เชียงดาว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500606",
-      "subdistrict_name_th": "สบเปิง",
-      "district_name_th": "แม่แตง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500609",
-      "subdistrict_name_th": "ป่าแป๋",
-      "district_name_th": "แม่แตง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500612",
-      "subdistrict_name_th": "กื้ดช้าง",
-      "district_name_th": "แม่แตง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500903",
-      "subdistrict_name_th": "ม่อนปิ่น",
-      "district_name_th": "ฝาง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500904",
-      "subdistrict_name_th": "แม่งอน",
-      "district_name_th": "ฝาง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500910",
-      "subdistrict_name_th": "แม่คะ",
-      "district_name_th": "ฝาง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500911",
-      "subdistrict_name_th": "แม่ข่า",
-      "district_name_th": "ฝาง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "500912",
-      "subdistrict_name_th": "โป่งน้ำร้อน",
-      "district_name_th": "ฝาง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501001",
-      "subdistrict_name_th": "แม่อาย",
-      "district_name_th": "แม่อาย",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501002",
-      "subdistrict_name_th": "แม่สาว",
-      "district_name_th": "แม่อาย",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501005",
-      "subdistrict_name_th": "ท่าตอน",
-      "district_name_th": "แม่อาย",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501103",
-      "subdistrict_name_th": "ป่าตุ้ม",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501105",
-      "subdistrict_name_th": "สันทราย",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501106",
-      "subdistrict_name_th": "บ้านโป่ง",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501107",
-      "subdistrict_name_th": "น้ำแพร่",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501109",
-      "subdistrict_name_th": "แม่แวน",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501110",
-      "subdistrict_name_th": "แม่ปั๋ง",
-      "district_name_th": "พร้าว",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501604",
-      "subdistrict_name_th": "บ่อหลวง",
-      "district_name_th": "ฮอด",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501605",
-      "subdistrict_name_th": "บ่อสลี",
-      "district_name_th": "ฮอด",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "501606",
-      "subdistrict_name_th": "นาคอเรือ",
-      "district_name_th": "ฮอด",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502002",
-      "subdistrict_name_th": "เปียงหลวง",
-      "district_name_th": "เวียงแหง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502003",
-      "subdistrict_name_th": "แสนไห",
-      "district_name_th": "เวียงแหง",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
       "value": 0.0,
       "display_value": "0"
     },
@@ -889,107 +295,8 @@
       "display_value": "0"
     },
     {
-      "subdistrict_code": "502102",
-      "subdistrict_name_th": "ศรีดงเย็น",
-      "district_name_th": "ไชยปราการ",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502103",
-      "subdistrict_name_th": "แม่ทะลบ",
-      "district_name_th": "ไชยปราการ",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502104",
-      "subdistrict_name_th": "หนองบัว",
-      "district_name_th": "ไชยปราการ",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "630111",
-      "subdistrict_name_th": "แม่ท้อ",
-      "district_name_th": "เมืองตาก",
-      "province_code": "63",
-      "province_name_th": "ตาก",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710103",
-      "subdistrict_name_th": "ปากแพรก",
-      "district_name_th": "เมืองกาญจนบุรี",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710104",
-      "subdistrict_name_th": "ท่ามะขาม",
-      "district_name_th": "เมืองกาญจนบุรี",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710401",
-      "subdistrict_name_th": "นาสวน",
-      "district_name_th": "ศรีสวัสดิ์",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710402",
-      "subdistrict_name_th": "ด่านแม่แฉลบ",
-      "district_name_th": "ศรีสวัสดิ์",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
       "subdistrict_code": "710403",
       "subdistrict_name_th": "หนองเป็ด",
-      "district_name_th": "ศรีสวัสดิ์",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710404",
-      "subdistrict_name_th": "ท่ากระดาน",
-      "district_name_th": "ศรีสวัสดิ์",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710405",
-      "subdistrict_name_th": "เขาโจด",
-      "district_name_th": "ศรีสวัสดิ์",
-      "province_code": "71",
-      "province_name_th": "กาญจนบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "710406",
-      "subdistrict_name_th": "แม่กระบุง",
       "district_name_th": "ศรีสวัสดิ์",
       "province_code": "71",
       "province_name_th": "กาญจนบุรี",
@@ -1002,42 +309,6 @@
       "district_name_th": "ด่านช้าง",
       "province_code": "72",
       "province_name_th": "สุพรรณบุรี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "770104",
-      "subdistrict_name_th": "ห้วยทราย",
-      "district_name_th": "เมืองประจวบคีรีขันธ์",
-      "province_code": "77",
-      "province_name_th": "ประจวบคีรีขันธ์",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "770106",
-      "subdistrict_name_th": "บ่อนอก",
-      "district_name_th": "เมืองประจวบคีรีขันธ์",
-      "province_code": "77",
-      "province_name_th": "ประจวบคีรีขันธ์",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "770303",
-      "subdistrict_name_th": "นาหูกวาง",
-      "district_name_th": "ทับสะแก",
-      "province_code": "77",
-      "province_name_th": "ประจวบคีรีขันธ์",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "770405",
-      "subdistrict_name_th": "ชัยเกษม",
-      "district_name_th": "บางสะพาน",
-      "province_code": "77",
-      "province_name_th": "ประจวบคีรีขันธ์",
       "value": 0.0,
       "display_value": "0"
     },
@@ -1060,24 +331,6 @@
       "display_value": "0"
     },
     {
-      "subdistrict_code": "802303",
-      "subdistrict_name_th": "สวนหลวง",
-      "district_name_th": "เฉลิมพระเกียรติ",
-      "province_code": "80",
-      "province_name_th": "นครศรีธรรมราช",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "810106",
-      "subdistrict_name_th": "เขาทอง",
-      "district_name_th": "เมืองกระบี่",
-      "province_code": "81",
-      "province_name_th": "กระบี่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
       "subdistrict_code": "810302",
       "subdistrict_name_th": "เกาะลันตาน้อย",
       "district_name_th": "เกาะลันตา",
@@ -1087,92 +340,11 @@
       "display_value": "0"
     },
     {
-      "subdistrict_code": "810402",
-      "subdistrict_name_th": "คลองท่อมเหนือ",
-      "district_name_th": "คลองท่อม",
-      "province_code": "81",
-      "province_name_th": "กระบี่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "830203",
-      "subdistrict_name_th": "กมลา",
-      "district_name_th": "กะทู้",
-      "province_code": "83",
-      "province_name_th": "ภูเก็ต",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
       "subdistrict_code": "830305",
       "subdistrict_name_th": "ไม้ขาว",
       "district_name_th": "ถลาง",
       "province_code": "83",
       "province_name_th": "ภูเก็ต",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "840210",
-      "subdistrict_name_th": "ช้างขวา",
-      "district_name_th": "กาญจนดิษฐ์",
-      "province_code": "84",
-      "province_name_th": "สุราษฎร์ธานี",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "850104",
-      "subdistrict_name_th": "บางริ้น",
-      "district_name_th": "เมืองระนอง",
-      "province_code": "85",
-      "province_name_th": "ระนอง",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "900301",
-      "subdistrict_name_th": "บ้านนา",
-      "district_name_th": "จะนะ",
-      "province_code": "90",
-      "province_name_th": "สงขลา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "900311",
-      "subdistrict_name_th": "คู",
-      "district_name_th": "จะนะ",
-      "province_code": "90",
-      "province_name_th": "สงขลา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "900314",
-      "subdistrict_name_th": "ตลิ่งชัน",
-      "district_name_th": "จะนะ",
-      "province_code": "90",
-      "province_name_th": "สงขลา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "900503",
-      "subdistrict_name_th": "เกาะสะบ้า",
-      "district_name_th": "เทพา",
-      "province_code": "90",
-      "province_name_th": "สงขลา",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "901403",
-      "subdistrict_name_th": "แม่ทอม",
-      "district_name_th": "บางกล่ำ",
-      "province_code": "90",
-      "province_name_th": "สงขลา",
       "value": 0.0,
       "display_value": "0"
     },
@@ -1222,24 +394,6 @@
       "display_value": "0"
     },
     {
-      "subdistrict_code": "961002",
-      "subdistrict_name_th": "ปาเสมัส",
-      "district_name_th": "สุไหงโก-ลก",
-      "province_code": "96",
-      "province_name_th": "นราธิวาส",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "961004",
-      "subdistrict_name_th": "ปูโยะ",
-      "district_name_th": "สุไหงโก-ลก",
-      "province_code": "96",
-      "province_name_th": "นราธิวาส",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
       "subdistrict_code": "961102",
       "subdistrict_name_th": "สุไหงปาดี",
       "district_name_th": "สุไหงปาดี",
@@ -1265,6 +419,852 @@
       "province_name_th": "นราธิวาส",
       "value": 0.0,
       "display_value": "0"
+    },
+    {
+      "subdistrict_code": "191101",
+      "subdistrict_name_th": "มวกเหล็ก",
+      "district_name_th": "มวกเหล็ก",
+      "province_code": "19",
+      "province_name_th": "สระบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "191102",
+      "subdistrict_name_th": "มิตรภาพ",
+      "district_name_th": "มวกเหล็ก",
+      "province_code": "19",
+      "province_name_th": "สระบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "200108",
+      "subdistrict_name_th": "หนองข้างคอก",
+      "district_name_th": "เมืองชลบุรี",
+      "province_code": "20",
+      "province_name_th": "ชลบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "220409",
+      "subdistrict_name_th": "เทพนิมิต",
+      "district_name_th": "โป่งน้ำร้อน",
+      "province_code": "22",
+      "province_name_th": "จันทบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "250202",
+      "subdistrict_name_th": "เมืองเก่า",
+      "district_name_th": "กบินทร์บุรี",
+      "province_code": "25",
+      "province_name_th": "ปราจีนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "250301",
+      "subdistrict_name_th": "นาดี",
+      "district_name_th": "นาดี",
+      "province_code": "25",
+      "province_name_th": "ปราจีนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "250704",
+      "subdistrict_name_th": "หนองแสง",
+      "district_name_th": "ประจันตคาม",
+      "province_code": "25",
+      "province_name_th": "ปราจีนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "250804",
+      "subdistrict_name_th": "ท่าตูม",
+      "district_name_th": "ศรีมหาโพธิ",
+      "province_code": "25",
+      "province_name_th": "ปราจีนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "300120",
+      "subdistrict_name_th": "สุรนารี",
+      "district_name_th": "เมืองนครราชสีมา",
+      "province_code": "30",
+      "province_name_th": "นครราชสีมา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "302803",
+      "subdistrict_name_th": "พังเทียม",
+      "district_name_th": "พระทองคำ",
+      "province_code": "30",
+      "province_name_th": "นครราชสีมา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "340105",
+      "subdistrict_name_th": "หนองขอน",
+      "district_name_th": "เมืองอุบลราชธานี",
+      "province_code": "34",
+      "province_name_th": "อุบลราชธานี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "340111",
+      "subdistrict_name_th": "หนองบ่อ",
+      "district_name_th": "เมืองอุบลราชธานี",
+      "province_code": "34",
+      "province_name_th": "อุบลราชธานี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "340116",
+      "subdistrict_name_th": "กุดลาด",
+      "district_name_th": "เมืองอุบลราชธานี",
+      "province_code": "34",
+      "province_name_th": "อุบลราชธานี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490101",
+      "subdistrict_name_th": "มุกดาหาร",
+      "district_name_th": "เมืองมุกดาหาร",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490108",
+      "subdistrict_name_th": "นาสีนวน",
+      "district_name_th": "เมืองมุกดาหาร",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490110",
+      "subdistrict_name_th": "คำอาฮวน",
+      "district_name_th": "เมืองมุกดาหาร",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490111",
+      "subdistrict_name_th": "ดงเย็น",
+      "district_name_th": "เมืองมุกดาหาร",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490112",
+      "subdistrict_name_th": "ดงมอน",
+      "district_name_th": "เมืองมุกดาหาร",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490201",
+      "subdistrict_name_th": "นิคมคำสร้อย",
+      "district_name_th": "นิคมคำสร้อย",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490205",
+      "subdistrict_name_th": "นาอุดม",
+      "district_name_th": "นิคมคำสร้อย",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490207",
+      "subdistrict_name_th": "ร่มเกล้า",
+      "district_name_th": "นิคมคำสร้อย",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490303",
+      "subdistrict_name_th": "ป่าไร่",
+      "district_name_th": "ดอนตาล",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490304",
+      "subdistrict_name_th": "เหล่าหมี",
+      "district_name_th": "ดอนตาล",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490305",
+      "subdistrict_name_th": "บ้านบาก",
+      "district_name_th": "ดอนตาล",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490307",
+      "subdistrict_name_th": "บ้านแก้ง",
+      "district_name_th": "ดอนตาล",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490401",
+      "subdistrict_name_th": "ดงหลวง",
+      "district_name_th": "ดงหลวง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490403",
+      "subdistrict_name_th": "กกตูม",
+      "district_name_th": "ดงหลวง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490404",
+      "subdistrict_name_th": "หนองแคน",
+      "district_name_th": "ดงหลวง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490406",
+      "subdistrict_name_th": "พังแดง",
+      "district_name_th": "ดงหลวง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490504",
+      "subdistrict_name_th": "คำชะอี",
+      "district_name_th": "คำชะอี",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490506",
+      "subdistrict_name_th": "บ้านค้อ",
+      "district_name_th": "คำชะอี",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490507",
+      "subdistrict_name_th": "บ้านเหล่า",
+      "district_name_th": "คำชะอี",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490512",
+      "subdistrict_name_th": "คำบก",
+      "district_name_th": "คำชะอี",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490514",
+      "subdistrict_name_th": "น้ำเที่ยง",
+      "district_name_th": "คำชะอี",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490701",
+      "subdistrict_name_th": "หนองสูง",
+      "district_name_th": "หนองสูง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490704",
+      "subdistrict_name_th": "บ้านเป้า",
+      "district_name_th": "หนองสูง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490705",
+      "subdistrict_name_th": "หนองสูงใต้",
+      "district_name_th": "หนองสูง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "490706",
+      "subdistrict_name_th": "หนองสูงเหนือ",
+      "district_name_th": "หนองสูง",
+      "province_code": "49",
+      "province_name_th": "มุกดาหาร",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500401",
+      "subdistrict_name_th": "เชียงดาว",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500402",
+      "subdistrict_name_th": "เมืองนะ",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500403",
+      "subdistrict_name_th": "เมืองงาย",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500404",
+      "subdistrict_name_th": "แม่นะ",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500405",
+      "subdistrict_name_th": "เมืองคอง",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500407",
+      "subdistrict_name_th": "ทุ่งข้าวพวง",
+      "district_name_th": "เชียงดาว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500606",
+      "subdistrict_name_th": "สบเปิง",
+      "district_name_th": "แม่แตง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500609",
+      "subdistrict_name_th": "ป่าแป๋",
+      "district_name_th": "แม่แตง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500612",
+      "subdistrict_name_th": "กื้ดช้าง",
+      "district_name_th": "แม่แตง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500903",
+      "subdistrict_name_th": "ม่อนปิ่น",
+      "district_name_th": "ฝาง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500904",
+      "subdistrict_name_th": "แม่งอน",
+      "district_name_th": "ฝาง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500910",
+      "subdistrict_name_th": "แม่คะ",
+      "district_name_th": "ฝาง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500911",
+      "subdistrict_name_th": "แม่ข่า",
+      "district_name_th": "ฝาง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "500912",
+      "subdistrict_name_th": "โป่งน้ำร้อน",
+      "district_name_th": "ฝาง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501001",
+      "subdistrict_name_th": "แม่อาย",
+      "district_name_th": "แม่อาย",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501002",
+      "subdistrict_name_th": "แม่สาว",
+      "district_name_th": "แม่อาย",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501005",
+      "subdistrict_name_th": "ท่าตอน",
+      "district_name_th": "แม่อาย",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501103",
+      "subdistrict_name_th": "ป่าตุ้ม",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501105",
+      "subdistrict_name_th": "สันทราย",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501106",
+      "subdistrict_name_th": "บ้านโป่ง",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501107",
+      "subdistrict_name_th": "น้ำแพร่",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501109",
+      "subdistrict_name_th": "แม่แวน",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501110",
+      "subdistrict_name_th": "แม่ปั๋ง",
+      "district_name_th": "พร้าว",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501604",
+      "subdistrict_name_th": "บ่อหลวง",
+      "district_name_th": "ฮอด",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501605",
+      "subdistrict_name_th": "บ่อสลี",
+      "district_name_th": "ฮอด",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "501606",
+      "subdistrict_name_th": "นาคอเรือ",
+      "district_name_th": "ฮอด",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502002",
+      "subdistrict_name_th": "เปียงหลวง",
+      "district_name_th": "เวียงแหง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502003",
+      "subdistrict_name_th": "แสนไห",
+      "district_name_th": "เวียงแหง",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502102",
+      "subdistrict_name_th": "ศรีดงเย็น",
+      "district_name_th": "ไชยปราการ",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502103",
+      "subdistrict_name_th": "แม่ทะลบ",
+      "district_name_th": "ไชยปราการ",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502104",
+      "subdistrict_name_th": "หนองบัว",
+      "district_name_th": "ไชยปราการ",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "630111",
+      "subdistrict_name_th": "แม่ท้อ",
+      "district_name_th": "เมืองตาก",
+      "province_code": "63",
+      "province_name_th": "ตาก",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710103",
+      "subdistrict_name_th": "ปากแพรก",
+      "district_name_th": "เมืองกาญจนบุรี",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710104",
+      "subdistrict_name_th": "ท่ามะขาม",
+      "district_name_th": "เมืองกาญจนบุรี",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710401",
+      "subdistrict_name_th": "นาสวน",
+      "district_name_th": "ศรีสวัสดิ์",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710402",
+      "subdistrict_name_th": "ด่านแม่แฉลบ",
+      "district_name_th": "ศรีสวัสดิ์",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710404",
+      "subdistrict_name_th": "ท่ากระดาน",
+      "district_name_th": "ศรีสวัสดิ์",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710405",
+      "subdistrict_name_th": "เขาโจด",
+      "district_name_th": "ศรีสวัสดิ์",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "710406",
+      "subdistrict_name_th": "แม่กระบุง",
+      "district_name_th": "ศรีสวัสดิ์",
+      "province_code": "71",
+      "province_name_th": "กาญจนบุรี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "770104",
+      "subdistrict_name_th": "ห้วยทราย",
+      "district_name_th": "เมืองประจวบคีรีขันธ์",
+      "province_code": "77",
+      "province_name_th": "ประจวบคีรีขันธ์",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "770106",
+      "subdistrict_name_th": "บ่อนอก",
+      "district_name_th": "เมืองประจวบคีรีขันธ์",
+      "province_code": "77",
+      "province_name_th": "ประจวบคีรีขันธ์",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "770303",
+      "subdistrict_name_th": "นาหูกวาง",
+      "district_name_th": "ทับสะแก",
+      "province_code": "77",
+      "province_name_th": "ประจวบคีรีขันธ์",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "770405",
+      "subdistrict_name_th": "ชัยเกษม",
+      "district_name_th": "บางสะพาน",
+      "province_code": "77",
+      "province_name_th": "ประจวบคีรีขันธ์",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "802303",
+      "subdistrict_name_th": "สวนหลวง",
+      "district_name_th": "เฉลิมพระเกียรติ",
+      "province_code": "80",
+      "province_name_th": "นครศรีธรรมราช",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "810106",
+      "subdistrict_name_th": "เขาทอง",
+      "district_name_th": "เมืองกระบี่",
+      "province_code": "81",
+      "province_name_th": "กระบี่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "810402",
+      "subdistrict_name_th": "คลองท่อมเหนือ",
+      "district_name_th": "คลองท่อม",
+      "province_code": "81",
+      "province_name_th": "กระบี่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "830203",
+      "subdistrict_name_th": "กมลา",
+      "district_name_th": "กะทู้",
+      "province_code": "83",
+      "province_name_th": "ภูเก็ต",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "840210",
+      "subdistrict_name_th": "ช้างขวา",
+      "district_name_th": "กาญจนดิษฐ์",
+      "province_code": "84",
+      "province_name_th": "สุราษฎร์ธานี",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "850104",
+      "subdistrict_name_th": "บางริ้น",
+      "district_name_th": "เมืองระนอง",
+      "province_code": "85",
+      "province_name_th": "ระนอง",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "900301",
+      "subdistrict_name_th": "บ้านนา",
+      "district_name_th": "จะนะ",
+      "province_code": "90",
+      "province_name_th": "สงขลา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "900311",
+      "subdistrict_name_th": "คู",
+      "district_name_th": "จะนะ",
+      "province_code": "90",
+      "province_name_th": "สงขลา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "900314",
+      "subdistrict_name_th": "ตลิ่งชัน",
+      "district_name_th": "จะนะ",
+      "province_code": "90",
+      "province_name_th": "สงขลา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "900503",
+      "subdistrict_name_th": "เกาะสะบ้า",
+      "district_name_th": "เทพา",
+      "province_code": "90",
+      "province_name_th": "สงขลา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "901403",
+      "subdistrict_name_th": "แม่ทอม",
+      "district_name_th": "บางกล่ำ",
+      "province_code": "90",
+      "province_name_th": "สงขลา",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "961002",
+      "subdistrict_name_th": "ปาเสมัส",
+      "district_name_th": "สุไหงโก-ลก",
+      "province_code": "96",
+      "province_name_th": "นราธิวาส",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "961004",
+      "subdistrict_name_th": "ปูโยะ",
+      "district_name_th": "สุไหงโก-ลก",
+      "province_code": "96",
+      "province_name_th": "นราธิวาส",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
     }
   ],
   "rankings": {
@@ -1273,7 +1273,7 @@
         "subdistrict_code": "500406",
         "subdistrict_name_th": "ปิงโค้ง",
         "value": 12177.31799551234,
-        "display_value": "12177.317996",
+        "display_value": "12,177",
         "rank_desc": 1,
         "province_name_th": "เชียงใหม่"
       },
@@ -1281,7 +1281,7 @@
         "subdistrict_code": "500901",
         "subdistrict_name_th": "เวียง",
         "value": 9863.928204843369,
-        "display_value": "9863.928205",
+        "display_value": "9,864",
         "rank_desc": 2,
         "province_name_th": "เชียงใหม่"
       },
@@ -1289,7 +1289,7 @@
         "subdistrict_code": "502001",
         "subdistrict_name_th": "เมืองแหง",
         "value": 6102.1839964987785,
-        "display_value": "6102.183996",
+        "display_value": "6,102",
         "rank_desc": 3,
         "province_name_th": "เชียงใหม่"
       },
@@ -1297,7 +1297,7 @@
         "subdistrict_code": "501007",
         "subdistrict_name_th": "มะลิกา",
         "value": 5977.275261324043,
-        "display_value": "5977.275261",
+        "display_value": "5,977",
         "rank_desc": 4,
         "province_name_th": "เชียงใหม่"
       },
@@ -1305,7 +1305,7 @@
         "subdistrict_code": "501111",
         "subdistrict_name_th": "โหล่งขอด",
         "value": 4416.069017771043,
-        "display_value": "4416.069018",
+        "display_value": "4,416",
         "rank_desc": 5,
         "province_name_th": "เชียงใหม่"
       },
@@ -1313,7 +1313,7 @@
         "subdistrict_code": "500607",
         "subdistrict_name_th": "บ้านเป้า",
         "value": 3363.284849437849,
-        "display_value": "3363.284849",
+        "display_value": "3,363",
         "rank_desc": 6,
         "province_name_th": "เชียงใหม่"
       },
@@ -1321,7 +1321,7 @@
         "subdistrict_code": "501601",
         "subdistrict_name_th": "หางดง",
         "value": 1203.3846233955585,
-        "display_value": "1203.384623",
+        "display_value": "1,203",
         "rank_desc": 7,
         "province_name_th": "เชียงใหม่"
       },
@@ -1329,7 +1329,7 @@
         "subdistrict_code": "801803",
         "subdistrict_name_th": "ดุสิต",
         "value": 164.20274824993518,
-        "display_value": "164.202748",
+        "display_value": "164",
         "rank_desc": 8,
         "province_name_th": "นครศรีธรรมราช"
       },
@@ -1337,7 +1337,7 @@
         "subdistrict_code": "220410",
         "subdistrict_name_th": "คลองใหญ่",
         "value": 148.02919708029194,
-        "display_value": "148.029197",
+        "display_value": "148",
         "rank_desc": 9,
         "province_name_th": "จันทบุรี"
       },
@@ -1345,52 +1345,12 @@
         "subdistrict_code": "200705",
         "subdistrict_name_th": "หนองขาม",
         "value": 77.68405000857311,
-        "display_value": "77.68405",
+        "display_value": "78",
         "rank_desc": 10,
         "province_name_th": "ชลบุรี"
       }
     ],
     "national_bottom_10": [
-      {
-        "subdistrict_code": "191101",
-        "subdistrict_name_th": "มวกเหล็ก",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "สระบุรี"
-      },
-      {
-        "subdistrict_code": "191102",
-        "subdistrict_name_th": "มิตรภาพ",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "สระบุรี"
-      },
-      {
-        "subdistrict_code": "200108",
-        "subdistrict_name_th": "หนองข้างคอก",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "ชลบุรี"
-      },
-      {
-        "subdistrict_code": "220409",
-        "subdistrict_name_th": "เทพนิมิต",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "จันทบุรี"
-      },
-      {
-        "subdistrict_code": "250202",
-        "subdistrict_name_th": "เมืองเก่า",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "ปราจีนบุรี"
-      },
       {
         "subdistrict_code": "250206",
         "subdistrict_name_th": "วังตะเคียน",
@@ -1400,36 +1360,76 @@
         "province_name_th": "ปราจีนบุรี"
       },
       {
-        "subdistrict_code": "250301",
-        "subdistrict_name_th": "นาดี",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "ปราจีนบุรี"
-      },
-      {
-        "subdistrict_code": "250704",
-        "subdistrict_name_th": "หนองแสง",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "ปราจีนบุรี"
-      },
-      {
-        "subdistrict_code": "250804",
-        "subdistrict_name_th": "ท่าตูม",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 23,
-        "province_name_th": "ปราจีนบุรี"
-      },
-      {
-        "subdistrict_code": "300120",
-        "subdistrict_name_th": "สุรนารี",
+        "subdistrict_code": "300408",
+        "subdistrict_name_th": "โนนเต็ง",
         "value": 0.0,
         "display_value": "0",
         "rank_desc": 23,
         "province_name_th": "นครราชสีมา"
+      },
+      {
+        "subdistrict_code": "301701",
+        "subdistrict_name_th": "ชุมพวง",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "นครราชสีมา"
+      },
+      {
+        "subdistrict_code": "301703",
+        "subdistrict_name_th": "ท่าลาด",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "นครราชสีมา"
+      },
+      {
+        "subdistrict_code": "380101",
+        "subdistrict_name_th": "บึงกาฬ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "บึงกาฬ"
+      },
+      {
+        "subdistrict_code": "380705",
+        "subdistrict_name_th": "นาสิงห์",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "บึงกาฬ"
+      },
+      {
+        "subdistrict_code": "400112",
+        "subdistrict_name_th": "ดอนช้าง",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "ขอนแก่น"
+      },
+      {
+        "subdistrict_code": "460902",
+        "subdistrict_name_th": "สหัสขันธ์",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "กาฬสินธุ์"
+      },
+      {
+        "subdistrict_code": "490703",
+        "subdistrict_name_th": "ภูวง",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "มุกดาหาร"
+      },
+      {
+        "subdistrict_code": "502101",
+        "subdistrict_name_th": "ปงตำ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 23,
+        "province_name_th": "เชียงใหม่"
       }
     ]
   }

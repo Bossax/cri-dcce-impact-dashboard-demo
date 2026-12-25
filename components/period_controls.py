@@ -17,7 +17,7 @@ def render_period_choice(*, control_key: str, options: list[PeriodOption], defau
     keys = [item.key for item in options]
     index = keys.index(default_key) if default_key in keys else 0
     selected_label = st.radio(
-        "Time period",
+        "ช่วงเวลาข้อมูล",
         labels,
         index=index,
         horizontal=True,

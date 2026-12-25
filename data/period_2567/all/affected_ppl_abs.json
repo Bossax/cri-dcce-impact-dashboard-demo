@@ -1,20 +1,20 @@
 {
   "metric_key": "affected_ppl_abs",
-  "metric_label": "Total Affected People (Score)",
+  "metric_label": "จำนวนผู้ได้รับผลกระทบ",
   "period_key": "period_2567",
-  "period_label": "2567 only",
-  "unit_label": "Score [0-1]",
+  "period_label": "เฉพาะปี 2567",
+  "unit_label": "คน",
   "source_mode": "single_year",
   "unit_metadata": {
-    "primary_unit": "Score [0-1]",
+    "primary_unit": "คน",
     "is_rate": false,
     "is_normalized_score": false
   },
   "legend": {
     "min": 0.0,
-    "max": 1109235.2451524953,
+    "max": 799361.4691610258,
     "display_min": "0",
-    "display_max": "1109235.245152",
+    "display_max": "799,361",
     "color_scheme": "OrRd"
   },
   "records": [
@@ -23,77 +23,77 @@
       "province_name_th": "กระบี่",
       "province_name_en": "KRABI",
       "raw_value": 181.1715084348719,
-      "normalized_score": 0.00016333010443602054,
+      "normalized_score": 0.0002266452855490038,
       "value": 181.1715084348719,
-      "display_value": "181.17",
+      "display_value": "181",
       "rank_desc": 60,
-      "normalized_value": 0.00016333010443602054
+      "normalized_value": 0.0002266452855490038
     },
     {
       "province_code": "10",
       "province_name_th": "กรุงเทพมหานคร",
       "province_name_en": "BANGKOK",
       "raw_value": 13.681184059316825,
-      "normalized_score": 1.233388870314517e-05,
+      "normalized_score": 1.7115140755628346e-05,
       "value": 13.681184059316825,
-      "display_value": "13.6812",
+      "display_value": "14",
       "rank_desc": 67,
-      "normalized_value": 1.233388870314517e-05
+      "normalized_value": 1.7115140755628346e-05
     },
     {
       "province_code": "71",
       "province_name_th": "กาญจนบุรี",
       "province_name_en": "KANCHANABURI",
       "raw_value": 21023.756729030945,
-      "normalized_score": 0.018953379655855276,
+      "normalized_score": 0.02630068816188569,
       "value": 21023.756729030945,
-      "display_value": "21,023.76",
+      "display_value": "21,024",
       "rank_desc": 24,
-      "normalized_value": 0.018953379655855276
+      "normalized_value": 0.02630068816188569
     },
     {
       "province_code": "46",
       "province_name_th": "กาฬสินธุ์",
       "province_name_en": "KALASIN",
       "raw_value": 57546.691526559836,
-      "normalized_score": 0.051879609648220686,
+      "normalized_score": 0.07199082486044553,
       "value": 57546.691526559836,
-      "display_value": "57,546.69",
+      "display_value": "57,547",
       "rank_desc": 12,
-      "normalized_value": 0.051879609648220686
+      "normalized_value": 0.07199082486044553
     },
     {
       "province_code": "62",
       "province_name_th": "กำแพงเพชร",
       "province_name_en": "KAMPHAENG PHET",
       "raw_value": 4131.669760141597,
-      "normalized_score": 0.003724791272363135,
+      "normalized_score": 0.005168712678230555,
       "value": 4131.669760141597,
-      "display_value": "4,131.67",
+      "display_value": "4,132",
       "rank_desc": 43,
-      "normalized_value": 0.003724791272363135
+      "normalized_value": 0.005168712678230555
     },
     {
       "province_code": "40",
       "province_name_th": "ขอนแก่น",
       "province_name_en": "KHON KAEN",
       "raw_value": 33840.23657848468,
-      "normalized_score": 0.030507718472137433,
+      "normalized_score": 0.042334085246818164,
       "value": 33840.23657848468,
-      "display_value": "33,840.24",
+      "display_value": "33,840",
       "rank_desc": 18,
-      "normalized_value": 0.030507718472137433
+      "normalized_value": 0.042334085246818164
     },
     {
       "province_code": "22",
       "province_name_th": "จันทบุรี",
       "province_name_en": "CHANTHABURI",
-      "raw_value": 3119.0296073272084,
-      "normalized_score": 0.0028118738752287036,
-      "value": 3119.0296073272084,
-      "display_value": "3,119.03",
-      "rank_desc": 45,
-      "normalized_value": 0.0028118738752287036
+      "raw_value": 2080.270181169051,
+      "normalized_score": 0.0026024148791564967,
+      "value": 2080.270181169051,
+      "display_value": "2,080",
+      "rank_desc": 47,
+      "normalized_value": 0.0026024148791564967
     },
     {
       "province_code": "24",
@@ -102,7 +102,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -110,309 +110,309 @@
       "province_code": "20",
       "province_name_th": "ชลบุรี",
       "province_name_en": "CHON BURI",
-      "raw_value": 13339.017531944415,
-      "normalized_score": 0.012025418043861917,
-      "value": 13339.017531944415,
-      "display_value": "13,339.02",
+      "raw_value": 12795.229181884402,
+      "normalized_score": 0.016006812531649425,
+      "value": 12795.229181884402,
+      "display_value": "12,795",
       "rank_desc": 32,
-      "normalized_value": 0.012025418043861917
+      "normalized_value": 0.016006812531649425
     },
     {
       "province_code": "18",
       "province_name_th": "ชัยนาท",
       "province_name_en": "CHAI NAT",
-      "raw_value": 3362.460826074189,
-      "normalized_score": 0.003031332479533613,
-      "value": 3362.460826074189,
-      "display_value": "3,362.46",
+      "raw_value": 3325.4231036542596,
+      "normalized_score": 0.004160099319203458,
+      "value": 3325.4231036542596,
+      "display_value": "3,325",
       "rank_desc": 44,
-      "normalized_value": 0.003031332479533613
+      "normalized_value": 0.004160099319203458
     },
     {
       "province_code": "36",
       "province_name_th": "ชัยภูมิ",
       "province_name_en": "CHAIYAPHUM",
       "raw_value": 8.468678028558267,
-      "normalized_score": 7.634699731700295e-06,
+      "normalized_score": 1.059430352259362e-05,
       "value": 8.468678028558267,
-      "display_value": "8.4687",
+      "display_value": "8",
       "rank_desc": 68,
-      "normalized_value": 7.634699731700295e-06
+      "normalized_value": 1.059430352259362e-05
     },
     {
       "province_code": "86",
       "province_name_th": "ชุมพร",
       "province_name_en": "CHUMPHON",
       "raw_value": 96645.48007219212,
-      "normalized_score": 0.08712802851743635,
+      "normalized_score": 0.12090335073771682,
       "value": 96645.48007219212,
-      "display_value": "96,645.48",
+      "display_value": "96,645",
       "rank_desc": 9,
-      "normalized_value": 0.08712802851743635
+      "normalized_value": 0.12090335073771682
     },
     {
       "province_code": "57",
       "province_name_th": "เชียงราย",
       "province_name_en": "CHIANG RAI",
-      "raw_value": 129764.98237221365,
-      "normalized_score": 0.11698598916623303,
-      "value": 129764.98237221365,
-      "display_value": "129,764.98",
-      "rank_desc": 7,
-      "normalized_value": 0.11698598916623303
+      "raw_value": 122267.45229799584,
+      "normalized_score": 0.15295639959519478,
+      "value": 122267.45229799584,
+      "display_value": "122,267",
+      "rank_desc": 8,
+      "normalized_value": 0.15295639959519478
     },
     {
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "province_name_en": "CHIANG MAI",
-      "raw_value": 1109235.2451524953,
-      "normalized_score": 1.0,
-      "value": 1109235.2451524953,
-      "display_value": "1,109,235.25",
-      "rank_desc": 1,
-      "normalized_value": 1.0
+      "raw_value": 758364.359113802,
+      "normalized_score": 0.9487126767690559,
+      "value": 758364.359113802,
+      "display_value": "758,364",
+      "rank_desc": 2,
+      "normalized_value": 0.9487126767690559
     },
     {
       "province_code": "92",
       "province_name_th": "ตรัง",
       "province_name_en": "TRANG",
       "raw_value": 4511.996706120137,
-      "normalized_score": 0.0040676643893512755,
+      "normalized_score": 0.00564450111769301,
       "value": 4511.996706120137,
-      "display_value": "4,512.00",
+      "display_value": "4,512",
       "rank_desc": 41,
-      "normalized_value": 0.0040676643893512755
+      "normalized_value": 0.00564450111769301
     },
     {
       "province_code": "23",
       "province_name_th": "ตราด",
       "province_name_en": "TRAT",
       "raw_value": 2687.0200635238193,
-      "normalized_score": 0.0024224077581977786,
+      "normalized_score": 0.0033614580727089533,
       "value": 2687.0200635238193,
-      "display_value": "2,687.02",
-      "rank_desc": 46,
-      "normalized_value": 0.0024224077581977786
+      "display_value": "2,687",
+      "rank_desc": 45,
+      "normalized_value": 0.0033614580727089533
     },
     {
       "province_code": "63",
       "province_name_th": "ตาก",
       "province_name_en": "TAK",
       "raw_value": 31154.101979454743,
-      "normalized_score": 0.028086108979679728,
+      "normalized_score": 0.03897373488886411,
       "value": 31154.101979454743,
-      "display_value": "31,154.10",
+      "display_value": "31,154",
       "rank_desc": 20,
-      "normalized_value": 0.028086108979679728
+      "normalized_value": 0.03897373488886411
     },
     {
       "province_code": "26",
       "province_name_th": "นครนายก",
       "province_name_en": "NAKHON NAYOK",
       "raw_value": 100.85812762421585,
-      "normalized_score": 9.092582305239507e-05,
+      "normalized_score": 0.0001261733665122389,
       "value": 100.85812762421585,
-      "display_value": "100.86",
+      "display_value": "101",
       "rank_desc": 64,
-      "normalized_value": 9.092582305239507e-05
+      "normalized_value": 0.0001261733665122389
     },
     {
       "province_code": "73",
       "province_name_th": "นครปฐม",
       "province_name_en": "NAKHON PATHOM",
       "raw_value": 15985.724553131804,
-      "normalized_score": 0.014411482706658965,
+      "normalized_score": 0.019998117459814155,
       "value": 15985.724553131804,
-      "display_value": "15,985.72",
+      "display_value": "15,986",
       "rank_desc": 29,
-      "normalized_value": 0.014411482706658965
+      "normalized_value": 0.019998117459814155
     },
     {
       "province_code": "48",
       "province_name_th": "นครพนม",
       "province_name_en": "NAKHON PHANOM",
       "raw_value": 8039.438704275368,
-      "normalized_score": 0.00724773102857016,
+      "normalized_score": 0.010057325771172338,
       "value": 8039.438704275368,
-      "display_value": "8,039.44",
+      "display_value": "8,039",
       "rank_desc": 36,
-      "normalized_value": 0.00724773102857016
+      "normalized_value": 0.010057325771172338
     },
     {
       "province_code": "30",
       "province_name_th": "นครราชสีมา",
       "province_name_en": "NAKHON RATCHASIMA",
       "raw_value": 16585.25902937999,
-      "normalized_score": 0.014951976239359293,
+      "normalized_score": 0.02074813419114026,
       "value": 16585.25902937999,
-      "display_value": "16,585.26",
+      "display_value": "16,585",
       "rank_desc": 27,
-      "normalized_value": 0.014951976239359293
+      "normalized_value": 0.02074813419114026
     },
     {
       "province_code": "80",
       "province_name_th": "นครศรีธรรมราช",
       "province_name_en": "NAKHON SI THAMMARAT",
-      "raw_value": 272062.4428843317,
-      "normalized_score": 0.24527028335358125,
-      "value": 272062.4428843317,
-      "display_value": "272,062.44",
+      "raw_value": 270717.6090733995,
+      "normalized_score": 0.33866732325431276,
+      "value": 270717.6090733995,
+      "display_value": "270,718",
       "rank_desc": 4,
-      "normalized_value": 0.24527028335358125
+      "normalized_value": 0.33866732325431276
     },
     {
       "province_code": "60",
       "province_name_th": "นครสวรรค์",
       "province_name_en": "NAKHON SAWAN",
       "raw_value": 16229.986555566844,
-      "normalized_score": 0.014631690280753366,
+      "normalized_score": 0.020303688858810162,
       "value": 16229.986555566844,
-      "display_value": "16,229.99",
+      "display_value": "16,230",
       "rank_desc": 28,
-      "normalized_value": 0.014631690280753366
+      "normalized_value": 0.020303688858810162
     },
     {
       "province_code": "12",
       "province_name_th": "นนทบุรี",
       "province_name_en": "NONTHABURI",
       "raw_value": 79.11080636590928,
-      "normalized_score": 7.132013403976655e-05,
+      "normalized_score": 9.896750020856079e-05,
       "value": 79.11080636590928,
-      "display_value": "79.1108",
+      "display_value": "79",
       "rank_desc": 65,
-      "normalized_value": 7.132013403976655e-05
+      "normalized_value": 9.896750020856079e-05
     },
     {
       "province_code": "96",
       "province_name_th": "นราธิวาส",
       "province_name_en": "NARATHIWAT",
-      "raw_value": 338424.3096302498,
-      "normalized_score": 0.3050969675812311,
-      "value": 338424.3096302498,
-      "display_value": "338,424.31",
+      "raw_value": 338372.31798327516,
+      "normalized_score": 0.4233032627134451,
+      "value": 338372.31798327516,
+      "display_value": "338,372",
       "rank_desc": 3,
-      "normalized_value": 0.3050969675812311
+      "normalized_value": 0.4233032627134451
     },
     {
       "province_code": "55",
       "province_name_th": "น่าน",
       "province_name_en": "NAN",
       "raw_value": 293.5344827586207,
-      "normalized_score": 0.00026462780013654017,
+      "normalized_score": 0.00036721119804123336,
       "value": 293.5344827586207,
-      "display_value": "293.53",
+      "display_value": "294",
       "rank_desc": 57,
-      "normalized_value": 0.00026462780013654017
+      "normalized_value": 0.00036721119804123336
     },
     {
       "province_code": "38",
       "province_name_th": "บึงกาฬ",
       "province_name_en": "BUENG KAN",
       "raw_value": 1289.8514056599847,
-      "normalized_score": 0.0011628294460501556,
+      "normalized_score": 0.0016136021755136076,
       "value": 1289.8514056599847,
-      "display_value": "1,289.85",
+      "display_value": "1,290",
       "rank_desc": 50,
-      "normalized_value": 0.0011628294460501556
+      "normalized_value": 0.0016136021755136076
     },
     {
       "province_code": "31",
       "province_name_th": "บุรีรัมย์",
       "province_name_en": "BURI RAM",
       "raw_value": 5022.876176015767,
-      "normalized_score": 0.004528233481550825,
+      "normalized_score": 0.006283610568930166,
       "value": 5022.876176015767,
-      "display_value": "5,022.88",
+      "display_value": "5,023",
       "rank_desc": 39,
-      "normalized_value": 0.004528233481550825
+      "normalized_value": 0.006283610568930166
     },
     {
       "province_code": "13",
       "province_name_th": "ปทุมธานี",
       "province_name_en": "PATHUM THANI",
       "raw_value": 174.2138334281044,
-      "normalized_score": 0.00015705760720229715,
+      "normalized_score": 0.00021794124454228633,
       "value": 174.2138334281044,
-      "display_value": "174.21",
+      "display_value": "174",
       "rank_desc": 61,
-      "normalized_value": 0.00015705760720229715
+      "normalized_value": 0.00021794124454228633
     },
     {
       "province_code": "77",
       "province_name_th": "ประจวบคีรีขันธ์",
       "province_name_en": "PRACHUAP KHIRI KHAN",
       "raw_value": 72970.25133673342,
-      "normalized_score": 0.06578428845965999,
+      "normalized_score": 0.09128567506927716,
       "value": 72970.25133673342,
-      "display_value": "72,970.25",
+      "display_value": "72,970",
       "rank_desc": 11,
-      "normalized_value": 0.06578428845965999
+      "normalized_value": 0.09128567506927716
     },
     {
       "province_code": "25",
       "province_name_th": "ปราจีนบุรี",
       "province_name_en": "PRACHIN BURI",
       "raw_value": 8797.128557095628,
-      "normalized_score": 0.007930805115993422,
+      "normalized_score": 0.011005194641578987,
       "value": 8797.128557095628,
-      "display_value": "8,797.13",
+      "display_value": "8,797",
       "rank_desc": 34,
-      "normalized_value": 0.007930805115993422
+      "normalized_value": 0.011005194641578987
     },
     {
       "province_code": "94",
       "province_name_th": "ปัตตานี",
       "province_name_en": "PATTANI",
       "raw_value": 127497.56696439776,
-      "normalized_score": 0.11494186424527979,
+      "normalized_score": 0.1594992652050311,
       "value": 127497.56696439776,
-      "display_value": "127,497.57",
-      "rank_desc": 8,
-      "normalized_value": 0.11494186424527979
+      "display_value": "127,498",
+      "rank_desc": 7,
+      "normalized_value": 0.1594992652050311
     },
     {
       "province_code": "14",
       "province_name_th": "พระนครศรีอยุธยา",
       "province_name_en": "PHRA NAKHON SI AYUTTHAYA",
       "raw_value": 27460.245126342223,
-      "normalized_score": 0.02475601568409147,
+      "normalized_score": 0.03435272550122196,
       "value": 27460.245126342223,
-      "display_value": "27,460.25",
+      "display_value": "27,460",
       "rank_desc": 22,
-      "normalized_value": 0.02475601568409147
+      "normalized_value": 0.03435272550122196
     },
     {
       "province_code": "56",
       "province_name_th": "พะเยา",
       "province_name_en": "PHAYAO",
       "raw_value": 50313.298421062485,
-      "normalized_score": 0.04535854647689771,
+      "normalized_score": 0.06294186092540723,
       "value": 50313.298421062485,
-      "display_value": "50,313.30",
+      "display_value": "50,313",
       "rank_desc": 13,
-      "normalized_value": 0.04535854647689771
+      "normalized_value": 0.06294186092540723
     },
     {
       "province_code": "82",
       "province_name_th": "พังงา",
       "province_name_en": "PHANGNGA",
-      "raw_value": 229.97452858518383,
-      "normalized_score": 0.00020732710179396384,
-      "value": 229.97452858518383,
-      "display_value": "229.97",
+      "raw_value": 228.52662601414187,
+      "normalized_score": 0.0002858864666744486,
+      "value": 228.52662601414187,
+      "display_value": "229",
       "rank_desc": 59,
-      "normalized_value": 0.00020732710179396384
+      "normalized_value": 0.0002858864666744486
     },
     {
       "province_code": "93",
       "province_name_th": "พัทลุง",
       "province_name_en": "PHATTHALUNG",
       "raw_value": 270559.519738641,
-      "normalized_score": 0.24391536504183567,
+      "normalized_score": 0.338469553733442,
       "value": 270559.519738641,
-      "display_value": "270,559.52",
+      "display_value": "270,560",
       "rank_desc": 5,
-      "normalized_value": 0.24391536504183567
+      "normalized_value": 0.338469553733442
     },
     {
       "province_code": "66",
@@ -421,7 +421,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -430,55 +430,55 @@
       "province_name_th": "พิษณุโลก",
       "province_name_en": "PHITSANULOK",
       "raw_value": 25789.265355420815,
-      "normalized_score": 0.023249590623921585,
+      "normalized_score": 0.03226233231192401,
       "value": 25789.265355420815,
-      "display_value": "25,789.27",
+      "display_value": "25,789",
       "rank_desc": 23,
-      "normalized_value": 0.023249590623921585
+      "normalized_value": 0.03226233231192401
     },
     {
       "province_code": "76",
       "province_name_th": "เพชรบุรี",
       "province_name_en": "PHETCHABURI",
-      "raw_value": 16934.611028826122,
-      "normalized_score": 0.015266924759948453,
-      "value": 16934.611028826122,
-      "display_value": "16,934.61",
+      "raw_value": 16915.570285866266,
+      "normalized_score": 0.021161353078001238,
+      "value": 16915.570285866266,
+      "display_value": "16,916",
       "rank_desc": 26,
-      "normalized_value": 0.015266924759948453
+      "normalized_value": 0.021161353078001238
     },
     {
       "province_code": "67",
       "province_name_th": "เพชรบูรณ์",
       "province_name_en": "PHETCHABUN",
       "raw_value": 35322.25162679715,
-      "normalized_score": 0.03184378767367883,
+      "normalized_score": 0.04418808385131424,
       "value": 35322.25162679715,
-      "display_value": "35,322.25",
+      "display_value": "35,322",
       "rank_desc": 17,
-      "normalized_value": 0.03184378767367883
+      "normalized_value": 0.04418808385131424
     },
     {
       "province_code": "54",
       "province_name_th": "แพร่",
       "province_name_en": "PHRAE",
       "raw_value": 29128.815636986557,
-      "normalized_score": 0.0262602687430672,
+      "normalized_score": 0.036440104709523795,
       "value": 29128.815636986557,
-      "display_value": "29,128.82",
+      "display_value": "29,129",
       "rank_desc": 21,
-      "normalized_value": 0.0262602687430672
+      "normalized_value": 0.036440104709523795
     },
     {
       "province_code": "83",
       "province_name_th": "ภูเก็ต",
       "province_name_en": "PHUKET",
       "raw_value": 465.6315287527572,
-      "normalized_score": 0.0004197770768532902,
+      "normalized_score": 0.0005825043446758364,
       "value": 465.6315287527572,
-      "display_value": "465.63",
+      "display_value": "466",
       "rank_desc": 54,
-      "normalized_value": 0.0004197770768532902
+      "normalized_value": 0.0005825043446758364
     },
     {
       "province_code": "44",
@@ -487,7 +487,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -495,12 +495,12 @@
       "province_code": "49",
       "province_name_th": "มุกดาหาร",
       "province_name_en": "MUKDAHAN",
-      "raw_value": 1577.882426720443,
-      "normalized_score": 0.001422495754273945,
-      "value": 1577.882426720443,
-      "display_value": "1,577.88",
+      "raw_value": 1575.1940919029898,
+      "normalized_score": 0.001970565448390005,
+      "value": 1575.1940919029898,
+      "display_value": "1,575",
       "rank_desc": 49,
-      "normalized_value": 0.001422495754273945
+      "normalized_value": 0.001970565448390005
     },
     {
       "province_code": "58",
@@ -509,7 +509,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -518,22 +518,22 @@
       "province_name_th": "ยโสธร",
       "province_name_en": "YASOTHON",
       "raw_value": 333.66996171825934,
-      "normalized_score": 0.0003008108182429662,
+      "normalized_score": 0.0004174206220728458,
       "value": 333.66996171825934,
-      "display_value": "333.67",
+      "display_value": "334",
       "rank_desc": 56,
-      "normalized_value": 0.0003008108182429662
+      "normalized_value": 0.0004174206220728458
     },
     {
       "province_code": "95",
       "province_name_th": "ยะลา",
       "province_name_en": "YALA",
-      "raw_value": 159420.46149615568,
-      "normalized_score": 0.14372105664045942,
-      "value": 159420.46149615568,
-      "display_value": "159,420.46",
+      "raw_value": 157861.28769496919,
+      "normalized_score": 0.1974842343360049,
+      "value": 157861.28769496919,
+      "display_value": "157,861",
       "rank_desc": 6,
-      "normalized_value": 0.14372105664045942
+      "normalized_value": 0.1974842343360049
     },
     {
       "province_code": "45",
@@ -542,7 +542,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -551,22 +551,22 @@
       "province_name_th": "ระนอง",
       "province_name_en": "RANONG",
       "raw_value": 2565.1067017541895,
-      "normalized_score": 0.002312500177905494,
+      "normalized_score": 0.0032089446398341054,
       "value": 2565.1067017541895,
-      "display_value": "2,565.11",
-      "rank_desc": 47,
-      "normalized_value": 0.002312500177905494
+      "display_value": "2,565",
+      "rank_desc": 46,
+      "normalized_value": 0.0032089446398341054
     },
     {
       "province_code": "21",
       "province_name_th": "ระยอง",
       "province_name_en": "RAYONG",
       "raw_value": 15501.581949720445,
-      "normalized_score": 0.01397501748836814,
+      "normalized_score": 0.01939245578848104,
       "value": 15501.581949720445,
-      "display_value": "15,501.58",
+      "display_value": "15,502",
       "rank_desc": 30,
-      "normalized_value": 0.01397501748836814
+      "normalized_value": 0.01939245578848104
     },
     {
       "province_code": "70",
@@ -575,7 +575,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -584,22 +584,22 @@
       "province_name_th": "ลพบุรี",
       "province_name_en": "LOP BURI",
       "raw_value": 805.7288336478143,
-      "normalized_score": 0.0007263822865068125,
+      "normalized_score": 0.0010079655634308612,
       "value": 805.7288336478143,
-      "display_value": "805.73",
+      "display_value": "806",
       "rank_desc": 52,
-      "normalized_value": 0.0007263822865068125
+      "normalized_value": 0.0010079655634308612
     },
     {
       "province_code": "52",
       "province_name_th": "ลำปาง",
       "province_name_en": "LAMPANG",
       "raw_value": 11293.128698372047,
-      "normalized_score": 0.010181004207831038,
+      "normalized_score": 0.014127687077818264,
       "value": 11293.128698372047,
-      "display_value": "11,293.13",
+      "display_value": "11,293",
       "rank_desc": 33,
-      "normalized_value": 0.010181004207831038
+      "normalized_value": 0.014127687077818264
     },
     {
       "province_code": "51",
@@ -608,7 +608,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -616,67 +616,67 @@
       "province_code": "42",
       "province_name_th": "เลย",
       "province_name_en": "LOEI",
-      "raw_value": 5836.4202408296105,
-      "normalized_score": 0.005261661371053199,
-      "value": 5836.4202408296105,
-      "display_value": "5,836.42",
+      "raw_value": 5830.727345489656,
+      "normalized_score": 0.007294231171298921,
+      "value": 5830.727345489656,
+      "display_value": "5,831",
       "rank_desc": 38,
-      "normalized_value": 0.005261661371053199
+      "normalized_value": 0.007294231171298921
     },
     {
       "province_code": "33",
       "province_name_th": "ศรีสะเกษ",
       "province_name_en": "SI SA KET",
       "raw_value": 8715.267835238908,
-      "normalized_score": 0.007857005872582737,
+      "normalized_score": 0.010902787001212437,
       "value": 8715.267835238908,
-      "display_value": "8,715.27",
+      "display_value": "8,715",
       "rank_desc": 35,
-      "normalized_value": 0.007857005872582737
+      "normalized_value": 0.010902787001212437
     },
     {
       "province_code": "47",
       "province_name_th": "สกลนคร",
       "province_name_en": "SAKON NAKHON",
       "raw_value": 40250.8670190168,
-      "normalized_score": 0.03628704298291855,
+      "normalized_score": 0.050353774320974355,
       "value": 40250.8670190168,
-      "display_value": "40,250.87",
+      "display_value": "40,251",
       "rank_desc": 16,
-      "normalized_value": 0.03628704298291855
+      "normalized_value": 0.050353774320974355
     },
     {
       "province_code": "90",
       "province_name_th": "สงขลา",
       "province_name_en": "SONGKHLA",
       "raw_value": 799361.4691610258,
-      "normalized_score": 0.7206419672060919,
+      "normalized_score": 1.0,
       "value": 799361.4691610258,
-      "display_value": "799,361.47",
-      "rank_desc": 2,
-      "normalized_value": 0.7206419672060919
+      "display_value": "799,361",
+      "rank_desc": 1,
+      "normalized_value": 1.0
     },
     {
       "province_code": "91",
       "province_name_th": "สตูล",
       "province_name_en": "SATUN",
       "raw_value": 45192.71718464053,
-      "normalized_score": 0.040742229731825313,
+      "normalized_score": 0.056536021472329404,
       "value": 45192.71718464053,
-      "display_value": "45,192.72",
+      "display_value": "45,193",
       "rank_desc": 15,
-      "normalized_value": 0.040742229731825313
+      "normalized_value": 0.056536021472329404
     },
     {
       "province_code": "11",
       "province_name_th": "สมุทรปราการ",
       "province_name_en": "SAMUT PRAKAN",
       "raw_value": 151.6689473630867,
-      "normalized_score": 0.00013673289595322546,
+      "normalized_score": 0.00018973762586064056,
       "value": 151.6689473630867,
-      "display_value": "151.67",
+      "display_value": "152",
       "rank_desc": 62,
-      "normalized_value": 0.00013673289595322546
+      "normalized_value": 0.00018973762586064056
     },
     {
       "province_code": "75",
@@ -685,7 +685,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -694,55 +694,55 @@
       "province_name_th": "สมุทรสาคร",
       "province_name_en": "SAMUT SAKHON",
       "raw_value": 36.499889918591194,
-      "normalized_score": 3.2905454526531265e-05,
+      "normalized_score": 4.5661307589543756e-05,
       "value": 36.499889918591194,
-      "display_value": "36.4999",
+      "display_value": "36",
       "rank_desc": 66,
-      "normalized_value": 3.2905454526531265e-05
+      "normalized_value": 4.5661307589543756e-05
     },
     {
       "province_code": "27",
       "province_name_th": "สระแก้ว",
       "province_name_en": "SA KAEO",
       "raw_value": 653.9822312096394,
-      "normalized_score": 0.0005895793827933509,
+      "normalized_score": 0.0008181307911876588,
       "value": 653.9822312096394,
-      "display_value": "653.98",
+      "display_value": "654",
       "rank_desc": 53,
-      "normalized_value": 0.0005895793827933509
+      "normalized_value": 0.0008181307911876588
     },
     {
       "province_code": "19",
       "province_name_th": "สระบุรี",
       "province_name_en": "SARABURI",
       "raw_value": 138.70803618193713,
-      "normalized_score": 0.0001250483491108938,
+      "normalized_score": 0.00017352354539620094,
       "value": 138.70803618193713,
-      "display_value": "138.71",
+      "display_value": "139",
       "rank_desc": 63,
-      "normalized_value": 0.0001250483491108938
+      "normalized_value": 0.00017352354539620094
     },
     {
       "province_code": "17",
       "province_name_th": "สิงห์บุรี",
       "province_name_en": "SING BURI",
       "raw_value": 1138.7314365982872,
-      "normalized_score": 0.0010265914661246964,
+      "normalized_score": 0.0014245513206853078,
       "value": 1138.7314365982872,
-      "display_value": "1,138.73",
+      "display_value": "1,139",
       "rank_desc": 51,
-      "normalized_value": 0.0010265914661246964
+      "normalized_value": 0.0014245513206853078
     },
     {
       "province_code": "64",
       "province_name_th": "สุโขทัย",
       "province_name_en": "SUKHOTHAI",
       "raw_value": 47669.584786916086,
-      "normalized_score": 0.04297518041843556,
+      "normalized_score": 0.059634579130950556,
       "value": 47669.584786916086,
-      "display_value": "47,669.58",
+      "display_value": "47,670",
       "rank_desc": 14,
-      "normalized_value": 0.04297518041843556
+      "normalized_value": 0.059634579130950556
     },
     {
       "province_code": "72",
@@ -751,7 +751,7 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0",
       "rank_desc": 69,
       "normalized_value": 0.0
     },
@@ -759,144 +759,144 @@
       "province_code": "84",
       "province_name_th": "สุราษฎร์ธานี",
       "province_name_en": "SURAT THANI",
-      "raw_value": 77297.7190906846,
-      "normalized_score": 0.06968559593511461,
-      "value": 77297.7190906846,
-      "display_value": "77,297.72",
+      "raw_value": 77295.20125246058,
+      "normalized_score": 0.09669618093249625,
+      "value": 77295.20125246058,
+      "display_value": "77,295",
       "rank_desc": 10,
-      "normalized_value": 0.06968559593511461
+      "normalized_value": 0.09669618093249625
     },
     {
       "province_code": "32",
       "province_name_th": "สุรินทร์",
       "province_name_en": "SURIN",
       "raw_value": 247.6274211815156,
-      "normalized_score": 0.00022324157320431366,
+      "normalized_score": 0.0003097815328044449,
       "value": 247.6274211815156,
-      "display_value": "247.63",
+      "display_value": "248",
       "rank_desc": 58,
-      "normalized_value": 0.00022324157320431366
+      "normalized_value": 0.0003097815328044449
     },
     {
       "province_code": "43",
       "province_name_th": "หนองคาย",
       "province_name_en": "NONG KHAI",
       "raw_value": 4758.209883951836,
-      "normalized_score": 0.004289630991032643,
+      "normalized_score": 0.005952513434186214,
       "value": 4758.209883951836,
-      "display_value": "4,758.21",
+      "display_value": "4,758",
       "rank_desc": 40,
-      "normalized_value": 0.004289630991032643
+      "normalized_value": 0.005952513434186214
     },
     {
       "province_code": "39",
       "province_name_th": "หนองบัวลำภู",
       "province_name_en": "NONG BUA LAMPHU",
-      "raw_value": 18335.441158247344,
-      "normalized_score": 0.01652980396933441,
-      "value": 18335.441158247344,
-      "display_value": "18,335.44",
+      "raw_value": 18319.821413619502,
+      "normalized_score": 0.022918069134414458,
+      "value": 18319.821413619502,
+      "display_value": "18,320",
       "rank_desc": 25,
-      "normalized_value": 0.01652980396933441
+      "normalized_value": 0.022918069134414458
     },
     {
       "province_code": "15",
       "province_name_th": "อ่างทอง",
       "province_name_en": "ANG THONG",
       "raw_value": 4157.1177196634435,
-      "normalized_score": 0.0037477331682621855,
+      "normalized_score": 0.005200548037456157,
       "value": 4157.1177196634435,
-      "display_value": "4,157.12",
+      "display_value": "4,157",
       "rank_desc": 42,
-      "normalized_value": 0.0037477331682621855
+      "normalized_value": 0.005200548037456157
     },
     {
       "province_code": "37",
       "province_name_th": "อำนาจเจริญ",
       "province_name_en": "AMNAT CHAROEN",
       "raw_value": 463.13993256831895,
-      "normalized_score": 0.0004175308480255218,
+      "normalized_score": 0.0005793873615830019,
       "value": 463.13993256831895,
-      "display_value": "463.14",
+      "display_value": "463",
       "rank_desc": 55,
-      "normalized_value": 0.0004175308480255218
+      "normalized_value": 0.0005793873615830019
     },
     {
       "province_code": "41",
       "province_name_th": "อุดรธานี",
       "province_name_en": "UDON THANI",
       "raw_value": 14645.133645966058,
-      "normalized_score": 0.013202910482665628,
+      "normalized_score": 0.018321040243954888,
       "value": 14645.133645966058,
-      "display_value": "14,645.13",
+      "display_value": "14,645",
       "rank_desc": 31,
-      "normalized_value": 0.013202910482665628
+      "normalized_value": 0.018321040243954888
     },
     {
       "province_code": "53",
       "province_name_th": "อุตรดิตถ์",
       "province_name_en": "UTTARADIT",
       "raw_value": 32340.646869619683,
-      "normalized_score": 0.02915580532709593,
+      "normalized_score": 0.04045810076830821,
       "value": 32340.646869619683,
-      "display_value": "32,340.65",
+      "display_value": "32,341",
       "rank_desc": 19,
-      "normalized_value": 0.02915580532709593
+      "normalized_value": 0.04045810076830821
     },
     {
       "province_code": "61",
       "province_name_th": "อุทัยธานี",
       "province_name_en": "UTHAI THANI",
       "raw_value": 1710.5264374636415,
-      "normalized_score": 0.0015420772509157712,
+      "normalized_score": 0.0021398660098777764,
       "value": 1710.5264374636415,
-      "display_value": "1,710.53",
+      "display_value": "1,711",
       "rank_desc": 48,
-      "normalized_value": 0.0015420772509157712
+      "normalized_value": 0.0021398660098777764
     },
     {
       "province_code": "34",
       "province_name_th": "อุบลราชธานี",
       "province_name_en": "UBON RATCHATHANI",
       "raw_value": 7604.531204930119,
-      "normalized_score": 0.006855652340802302,
+      "normalized_score": 0.009513257141242367,
       "value": 7604.531204930119,
-      "display_value": "7,604.53",
+      "display_value": "7,605",
       "rank_desc": 37,
-      "normalized_value": 0.006855652340802302
+      "normalized_value": 0.009513257141242367
     }
   ],
   "rankings": {
     "top_10": [
       {
-        "province_code": "50",
-        "province_name_th": "เชียงใหม่",
-        "value": 1109235.2451524953,
-        "display_value": "1,109,235.25",
-        "rank_desc": 1,
-        "province_name_en": "CHIANG MAI"
-      },
-      {
         "province_code": "90",
         "province_name_th": "สงขลา",
         "value": 799361.4691610258,
-        "display_value": "799,361.47",
-        "rank_desc": 2,
+        "display_value": "799,361",
+        "rank_desc": 1,
         "province_name_en": "SONGKHLA"
+      },
+      {
+        "province_code": "50",
+        "province_name_th": "เชียงใหม่",
+        "value": 758364.359113802,
+        "display_value": "758,364",
+        "rank_desc": 2,
+        "province_name_en": "CHIANG MAI"
       },
       {
         "province_code": "96",
         "province_name_th": "นราธิวาส",
-        "value": 338424.3096302498,
-        "display_value": "338,424.31",
+        "value": 338372.31798327516,
+        "display_value": "338,372",
         "rank_desc": 3,
         "province_name_en": "NARATHIWAT"
       },
       {
         "province_code": "80",
         "province_name_th": "นครศรีธรรมราช",
-        "value": 272062.4428843317,
-        "display_value": "272,062.44",
+        "value": 270717.6090733995,
+        "display_value": "270,718",
         "rank_desc": 4,
         "province_name_en": "NAKHON SI THAMMARAT"
       },
@@ -904,47 +904,47 @@
         "province_code": "93",
         "province_name_th": "พัทลุง",
         "value": 270559.519738641,
-        "display_value": "270,559.52",
+        "display_value": "270,560",
         "rank_desc": 5,
         "province_name_en": "PHATTHALUNG"
       },
       {
         "province_code": "95",
         "province_name_th": "ยะลา",
-        "value": 159420.46149615568,
-        "display_value": "159,420.46",
+        "value": 157861.28769496919,
+        "display_value": "157,861",
         "rank_desc": 6,
         "province_name_en": "YALA"
-      },
-      {
-        "province_code": "57",
-        "province_name_th": "เชียงราย",
-        "value": 129764.98237221365,
-        "display_value": "129,764.98",
-        "rank_desc": 7,
-        "province_name_en": "CHIANG RAI"
       },
       {
         "province_code": "94",
         "province_name_th": "ปัตตานี",
         "value": 127497.56696439776,
-        "display_value": "127,497.57",
-        "rank_desc": 8,
+        "display_value": "127,498",
+        "rank_desc": 7,
         "province_name_en": "PATTANI"
+      },
+      {
+        "province_code": "57",
+        "province_name_th": "เชียงราย",
+        "value": 122267.45229799584,
+        "display_value": "122,267",
+        "rank_desc": 8,
+        "province_name_en": "CHIANG RAI"
       },
       {
         "province_code": "86",
         "province_name_th": "ชุมพร",
         "value": 96645.48007219212,
-        "display_value": "96,645.48",
+        "display_value": "96,645",
         "rank_desc": 9,
         "province_name_en": "CHUMPHON"
       },
       {
         "province_code": "84",
         "province_name_th": "สุราษฎร์ธานี",
-        "value": 77297.7190906846,
-        "display_value": "77,297.72",
+        "value": 77295.20125246058,
+        "display_value": "77,295",
         "rank_desc": 10,
         "province_name_en": "SURAT THANI"
       }
@@ -954,7 +954,7 @@
         "province_code": "24",
         "province_name_th": "ฉะเชิงเทรา",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "CHACHOENGSAO"
       },
@@ -962,7 +962,7 @@
         "province_code": "44",
         "province_name_th": "มหาสารคาม",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "MAHA SARAKHAM"
       },
@@ -970,7 +970,7 @@
         "province_code": "45",
         "province_name_th": "ร้อยเอ็ด",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "ROI ET"
       },
@@ -978,7 +978,7 @@
         "province_code": "51",
         "province_name_th": "ลำพูน",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "LAMPHUN"
       },
@@ -986,7 +986,7 @@
         "province_code": "58",
         "province_name_th": "แม่ฮ่องสอน",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "MAE HONG SON"
       },
@@ -994,7 +994,7 @@
         "province_code": "66",
         "province_name_th": "พิจิตร",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "PHICHIT"
       },
@@ -1002,7 +1002,7 @@
         "province_code": "70",
         "province_name_th": "ราชบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "RATCHABURI"
       },
@@ -1010,7 +1010,7 @@
         "province_code": "72",
         "province_name_th": "สุพรรณบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "SUPHAN BURI"
       },
@@ -1018,7 +1018,7 @@
         "province_code": "75",
         "province_name_th": "สมุทรสงคราม",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0",
         "rank_desc": 69,
         "province_name_en": "SAMUT SONGKHRAM"
       },
@@ -1026,7 +1026,7 @@
         "province_code": "36",
         "province_name_th": "ชัยภูมิ",
         "value": 8.468678028558267,
-        "display_value": "8.4687",
+        "display_value": "8",
         "rank_desc": 68,
         "province_name_en": "CHAIYAPHUM"
       }

@@ -54,20 +54,38 @@ def available_hazard_options() -> list[dict[str, str]]:
     return list(load_manifest().get("hazards", []))
 
 
-def ranking_rows(dataset: dict[str, Any], ranking_key: str = "top_10", use_score: bool = False) -> list[dict[str, Any]]:
+def ranking_rows(
+    dataset: dict[str, Any],
+    ranking_key: str = "top_10",
+    use_score: bool = False,
+    limit: int | None = 10,
+) -> list[dict[str, Any]]:
     rankings = dataset.get("rankings") or {}
     records = dataset.get("records") or []
     record_score_map = {
         str(r.get("province_code")).zfill(2): r.get("normalized_score") if r.get("normalized_score") is not None else r.get("normalized_value")
         for r in records if r.get("province_code")
     }
-    
+
+    if limit is None or limit > 10:
+        source_items = sorted(
+            records,
+            key=lambda item: (
+                item.get("rank_desc") is None,
+                int(item.get("rank_desc") or 999999),
+            ),
+        )
+        if limit is not None:
+            source_items = source_items[:limit]
+    else:
+        source_items = rankings.get(ranking_key, [])[:limit]
+
     rows: list[dict[str, Any]] = []
-    for item in rankings.get(ranking_key, []):
+    for item in source_items:
         code = str(item.get("province_code") or "").zfill(2)
         norm_score = record_score_map.get(code)
         if use_score and norm_score is not None:
-            disp_val = f"{float(norm_score):.4f}"
+            disp_val = f"{float(norm_score):.2f}"
         else:
             disp_val = item.get("display_value") if item.get("display_value") is not None else item.get("value", "-")
         rows.append(
@@ -88,16 +106,16 @@ def metric_summary(dataset: dict[str, Any], use_score: bool = False) -> dict[str
         min_score = min(scores, default=0.0)
         max_score = max(scores, default=1.0)
         return {
-            "metric_label": dataset.get("metric_label", "Metric"),
+            "metric_label": dataset.get("metric_label", "ตัวชี้วัด"),
             "period_label": dataset.get("period_label", ""),
-            "unit_label": "Score [0-1]",
+            "unit_label": "คะแนน 0–1",
             "source_mode": dataset.get("source_mode", ""),
-            "legend_min": f"{min_score:.4f}",
-            "legend_max": f"{max_score:.4f}",
+            "legend_min": f"{min_score:.2f}",
+            "legend_max": f"{max_score:.2f}",
             "legend_scheme": "OrRd" if dataset.get("metric_key") != "cri_score" else "GnBu",
         }
     return {
-        "metric_label": dataset.get("metric_label", "Metric"),
+        "metric_label": dataset.get("metric_label", "ตัวชี้วัด"),
         "period_label": dataset.get("period_label", ""),
         "unit_label": dataset.get("unit_label", ""),
         "source_mode": dataset.get("source_mode", ""),
@@ -129,35 +147,46 @@ def build_province_geojson_cached(metric_key: str, period_key: str, hazard_key: 
     for feature in base_geojson.get("features", []):
         old_props = feature.get("properties", {})
         code = str(old_props.get("prov_code") or old_props.get("province_code") or "")
+        has_data = code in record_map
         record = record_map.get(code, {})
-        val = get_val(record)
-        
-        intensity = (val / max_val) if max_val > 0 else 0.0
-        
+        val = get_val(record) if has_data else None
+        is_admin_gap = bool(record.get("administrative_gap")) if has_data else False
+
         new_props = old_props.copy()
         new_props["province_name_th"] = record.get("province_name_th") or old_props.get("province_name_th") or code
         new_props["province_code"] = code
         new_props["value"] = val
-        if use_score and record.get("normalized_score") is not None:
-            score_str = f"{float(record['normalized_score']):.4f}"
-            raw_str = record.get("display_value", str(record.get("value", "")))
-            new_props["display_value"] = f"{score_str} (Raw: {raw_str})"
+        new_props["has_data"] = has_data
+        new_props["administrative_gap"] = is_admin_gap
+
+        if not has_data:
+            new_props["display_value"] = "ไม่มีข้อมูล"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
         else:
-            new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
-        new_props["has_data"] = code in record_map
-        
-        if color_scheme == "GnBu":
-            r = int(255 * (1 - intensity))
-            g = int(255 * (1 - intensity))
-            b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
-        else:
-            r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
-            g = int(255 * (1 - intensity))
-            b = int(255 * (1 - intensity))
-        
-        new_props["fill_color"] = [r, g, b]
-        new_props["line_color"] = [80, 80, 80]
-        
+            intensity = (val / max_val) if max_val > 0 else 0.0
+            if use_score and record.get("normalized_score") is not None:
+                disp = f"{float(record['normalized_score']):.2f}"
+            else:
+                disp = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
+
+            if is_admin_gap:
+                disp = f"{disp}<br/>มีผลกระทบต่อประชาชน แต่ไม่พบข้อมูลผลกระทบทางเศรษฐกิจ*"
+
+            new_props["display_value"] = disp
+
+            if color_scheme == "GnBu":
+                r = int(255 * (1 - intensity))
+                g = int(255 * (1 - intensity))
+                b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+            else:
+                r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+                g = int(255 * (1 - intensity))
+                b = int(255 * (1 - intensity))
+
+            new_props["fill_color"] = [r, g, b]
+            new_props["line_color"] = [217, 119, 6] if is_admin_gap else [80, 80, 80]
+
         new_features.append({
             "type": feature.get("type", "Feature"),
             "geometry": feature.get("geometry"),
@@ -187,31 +216,37 @@ def build_province_geojson(dataset: dict[str, Any]) -> dict[str, Any]:
     for feature in base_geojson.get("features", []):
         old_props = feature.get("properties", {})
         code = str(old_props.get("prov_code") or old_props.get("province_code") or "")
+        has_data = code in record_map
         record = record_map.get(code, {})
-        value = float(record.get("value") or 0)
-        
-        # Linear scaling
-        intensity = (value / max_val) if max_val > 0 else 0.0
-        
+
         new_props = old_props.copy()
         new_props["province_name_th"] = record.get("province_name_th") or old_props.get("province_name_th") or code
         new_props["province_code"] = code
-        new_props["value"] = value
-        new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
-        new_props["has_data"] = code in record_map
-        
-        if color_scheme == "GnBu":
-            r = int(255 * (1 - intensity))
-            g = int(255 * (1 - intensity))
-            b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+        new_props["has_data"] = has_data
+
+        if not has_data:
+            new_props["value"] = None
+            new_props["display_value"] = "ไม่มีข้อมูล"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
         else:
-            r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
-            g = int(255 * (1 - intensity))
-            b = int(255 * (1 - intensity))
-        
-        new_props["fill_color"] = [r, g, b]
-        new_props["line_color"] = [80, 80, 80]
-        
+            value = float(record.get("value") or 0)
+            intensity = (value / max_val) if max_val > 0 else 0.0
+            new_props["value"] = value
+            new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
+
+            if color_scheme == "GnBu":
+                r = int(255 * (1 - intensity))
+                g = int(255 * (1 - intensity))
+                b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+            else:
+                r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+                g = int(255 * (1 - intensity))
+                b = int(255 * (1 - intensity))
+
+            new_props["fill_color"] = [r, g, b]
+            new_props["line_color"] = [80, 80, 80]
+
         new_features.append({
             "type": feature.get("type", "Feature"),
             "geometry": feature.get("geometry"),
@@ -251,12 +286,28 @@ def tambon_rank_rows(
     province_code: str | None = None,
     *,
     descending: bool = True,
-    limit: int = 10,
+    limit: int | None = 10,
 ) -> list[dict[str, Any]]:
     rows = tambon_records(dataset, province_code=province_code)
-    rows = sorted(rows, key=lambda item: float(item.get("value") or 0), reverse=descending)
+    if descending:
+        rows = sorted(
+            rows,
+            key=lambda item: (
+                item.get("value") is None,
+                -(float(item["value"])) if item.get("value") is not None else 0.0,
+            ),
+        )
+    else:
+        rows = sorted(
+            rows,
+            key=lambda item: (
+                item.get("value") is None,
+                float(item["value"]) if item.get("value") is not None else 0.0,
+            ),
+        )
     output: list[dict[str, Any]] = []
-    for index, item in enumerate(rows[:limit], start=1):
+    sliced = rows if limit is None else rows[:limit]
+    for index, item in enumerate(sliced, start=1):
         tambon_name = item.get("subdistrict_name_th")
         district_name = item.get("district_name_th")
         
@@ -277,7 +328,7 @@ def tambon_rank_rows(
         elif district_name:
             thai_name = district_name
         else:
-            thai_name = f"Subdistrict {item.get('subdistrict_code') or '-'}"
+            thai_name = f"ตำบล {item.get('subdistrict_code') or '-'}"
 
         output.append(
             {
@@ -307,8 +358,8 @@ def tambon_geojson_for_province_cached(metric_key: str, period_key: str, provinc
         if item.get("subdistrict_code")
     }
     
-    # Linear scaling
-    raw_values = [float(r.get("value") or 0) for r in record_map.values()]
+    # Linear scaling (ignore None values for missing DOPA population)
+    raw_values = [float(r["value"]) for r in record_map.values() if r.get("value") is not None]
     max_val = max(raw_values, default=0.0)
     color_scheme = (dataset.get("legend") or {}).get("color_scheme", "OrRd")
 
@@ -316,32 +367,44 @@ def tambon_geojson_for_province_cached(metric_key: str, period_key: str, provinc
     for feature in base_geojson.get("features", []):
         old_props = feature.get("properties", {})
         code = str(old_props.get("subdistrict_code") or "")
+        has_data = code in record_map
         record = record_map.get(code, {})
-        value = float(record.get("value") or 0)
-        
-        # Linear intensity
-        intensity = (value / max_val) if max_val > 0 else 0.0
-        
+        raw_val = record.get("value") if has_data else None
+
         new_props = old_props.copy()
         new_props["subdistrict_name_th"] = record.get("subdistrict_name_th") or old_props.get("subdistrict_name_th") or code
         new_props["district_name_th"] = record.get("district_name_th") or old_props.get("district_name_th") or "-"
         new_props["province_name_th"] = record.get("province_name_th") or old_props.get("province_name_th") or "-"
-        new_props["value"] = value
-        new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
-        new_props["has_data"] = code in record_map
-        
-        if color_scheme == "GnBu":
-            r = int(255 * (1 - intensity))
-            g = int(255 * (1 - intensity))
-            b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+        new_props["has_data"] = has_data
+
+        if not has_data:
+            new_props["value"] = None
+            new_props["display_value"] = "ไม่มีรายงานเหตุการณ์"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
+        elif raw_val is None:
+            new_props["value"] = None
+            new_props["display_value"] = record.get("display_value") or "ไม่มีข้อมูลประชากร"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
         else:
-            r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
-            g = int(255 * (1 - intensity))
-            b = int(255 * (1 - intensity))
-        
-        new_props["fill_color"] = [r, g, b]
-        new_props["line_color"] = [80, 80, 80]
-        
+            value = float(raw_val)
+            intensity = (value / max_val) if max_val > 0 else 0.0
+            new_props["value"] = value
+            new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(value)
+
+            if color_scheme == "GnBu":
+                r = int(255 * (1 - intensity))
+                g = int(255 * (1 - intensity))
+                b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+            else:
+                r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+                g = int(255 * (1 - intensity))
+                b = int(255 * (1 - intensity))
+
+            new_props["fill_color"] = [r, g, b]
+            new_props["line_color"] = [80, 80, 80]
+
         new_features.append({
             "type": feature.get("type", "Feature"),
             "geometry": feature.get("geometry"),
@@ -370,7 +433,7 @@ def tambon_geojson_for_province(dataset: dict[str, Any], province_code: str) -> 
         if item.get("subdistrict_code")
     }
     
-    raw_values = [float(r.get("value") or 0) for r in record_map.values()]
+    raw_values = [float(r["value"]) for r in record_map.values() if r.get("value") is not None]
     max_val = max(raw_values, default=0.0)
     color_scheme = (dataset.get("legend") or {}).get("color_scheme", "OrRd")
 
@@ -378,31 +441,44 @@ def tambon_geojson_for_province(dataset: dict[str, Any], province_code: str) -> 
     for feature in base_geojson.get("features", []):
         old_props = feature.get("properties", {})
         code = str(old_props.get("subdistrict_code") or "")
+        has_data = code in record_map
         record = record_map.get(code, {})
-        value = float(record.get("value") or 0)
-        
-        intensity = (value / max_val) if max_val > 0 else 0.0
-        
+        raw_val = record.get("value") if has_data else None
+
         new_props = old_props.copy()
         new_props["subdistrict_name_th"] = record.get("subdistrict_name_th") or old_props.get("subdistrict_name_th") or code
         new_props["district_name_th"] = record.get("district_name_th") or old_props.get("district_name_th") or "-"
         new_props["province_name_th"] = record.get("province_name_th") or old_props.get("province_name_th") or "-"
-        new_props["value"] = value
-        new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(record.get("value") or 0)
-        new_props["has_data"] = code in record_map
-        
-        if color_scheme == "GnBu":
-            r = int(255 * (1 - intensity))
-            g = int(255 * (1 - intensity))
-            b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+        new_props["has_data"] = has_data
+
+        if not has_data:
+            new_props["value"] = None
+            new_props["display_value"] = "ไม่มีรายงานเหตุการณ์"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
+        elif raw_val is None:
+            new_props["value"] = None
+            new_props["display_value"] = record.get("display_value") or "ไม่มีข้อมูลประชากร"
+            new_props["fill_color"] = [220, 220, 220]
+            new_props["line_color"] = [140, 140, 140]
         else:
-            r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
-            g = int(255 * (1 - intensity))
-            b = int(255 * (1 - intensity))
-        
-        new_props["fill_color"] = [r, g, b]
-        new_props["line_color"] = [80, 80, 80]
-        
+            value = float(raw_val)
+            intensity = (value / max_val) if max_val > 0 else 0.0
+            new_props["value"] = value
+            new_props["display_value"] = record.get("display_value") if record.get("display_value") is not None else str(value)
+
+            if color_scheme == "GnBu":
+                r = int(255 * (1 - intensity))
+                g = int(255 * (1 - intensity))
+                b = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+            else:
+                r = 255 if intensity < 0.5 else int(255 - (intensity - 0.5) * 2 * 55)
+                g = int(255 * (1 - intensity))
+                b = int(255 * (1 - intensity))
+
+            new_props["fill_color"] = [r, g, b]
+            new_props["line_color"] = [80, 80, 80]
+
         new_features.append({
             "type": feature.get("type", "Feature"),
             "geometry": feature.get("geometry"),

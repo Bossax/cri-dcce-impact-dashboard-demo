@@ -1,6 +1,28 @@
-# CRI Impact Dashboard V4.4
+# CRI Impact Dashboard V5.1
 
-This is the standalone production deployment repository for the Climate Resilience Index (CRI) Impact Dashboard, serving pre-computed Stage 1 analytical data to visualize climate risks, economic loss, and health impacts across Thailand.
+This is the standalone production deployment repository for the Thailand Climate Risk Index (CRI) Dashboard, serving pre-computed Stage 1 analytical data for Impact-based Index indicators alongside CRI Phase 2 pilot Capacity-based Index and 4-Quadrant Gap Analysis views.
+
+**v5.1 tabs (5 conceptual top-level tabs)**:
+1. `หน้าแรก` — General-user landing page explaining the 2-index CRI framework (Impact Index + Capacity Index, never merged into one score), 4-Quadrant Matrix, 7-hazard coverage, and plain-language indicator definitions
+2. `ดัชนีผลกระทบ` — 3 sub-tabs: `คะแนนดัชนีผลกระทบ` (`รวม 3 ภัยหลัก`, `อุทกภัย`, `ภัยแล้ง`, `วาตภัย`), `ตัวชี้วัดระดับจังหวัด` (7 individual hazards incl. `ความร้อน`), and `ตัวชี้วัดระดับตำบล` (6 DDPM hazards)
+3. `ดัชนีศักยภาพความพร้อม` — Visual pilot Capacity-based Index (3 dimensions & C1–C8 profiles across 8 pilot areas)
+4. `วิเคราะห์ความเสี่ยงจากการเปลี่ยนแปลงสภาพภูมิอากาศ` — Interactive Impact vs. Capacity 4-Quadrant Matrix analysis
+5. `ระเบียบวิธี` — Methodology, formulas, data lineage, and missing-data rules
+
+---
+
+## 🚀 Release V4.5 Summary: Data Accuracy & Visual Integrity (Missing Data vs. Zero)
+
+Release **v4.5** fixes multi-year denominator bugs and separates missing/blank records from recorded `0` values across Silver, Gold, and the interactive maps:
+
+* **Blank DDPM Cells Preserved as No Data (`NaN` / `null`)**:
+  Updated Silver and Gold DDPM pipelines (`consolidate_ddpm_master_silver.py`, `build_gold_ddpm_tambon_impact_climate*_2560_2567.py`) to stop coercing blank cells into `0.0` and to aggregate with `sum(min_count=1)`. Tambons with 100% blank impact rows now display in neutral grey (`ไม่มีข้อมูลผลกระทบในรายงาน ปภ. (No Data)`), distinct from explicit recorded `0`s (white) and absent subdistricts (`ไม่มีรายงานเหตุการณ์ (No Record)`).
+* **Multi-Year Calculation Fixes (`2561–2567`)**:
+  Fixed `pop_avg` triple-counting in `export_cri_app_assets.py` (filtering `geography_level == "province"`), aligned `gpp_avg` strictly to the 7-year `2561–2567` window, standardized Relief 7-year averaging (`sum / 7.0`), and removed stale `cold_spell/cri_score.json` files.
+* **Relief Administrative Gap Flag & Missing-Population `N/A` Guard**:
+  Flagged provinces where human impact is recorded (`> 0`) while Government Advance Payment is `0` with an amber outline, tooltip note, and `Data Flag` CSV column. Tambon rates with missing/zero DOPA population now emit `null` (`ไม่มีข้อมูลประชากร DOPA (N/A)`) in grey.
+* **Methodology Tab Update**:
+  Added Section 8 explaining Missing Data & Zero-Value Handling and corrected the `2561–2567` period description from 8 years to 7 years.
 
 ---
 

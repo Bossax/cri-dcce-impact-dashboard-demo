@@ -1,20 +1,20 @@
 {
   "metric_key": "loss_per_gpp",
-  "metric_label": "Relief per Unit GPP (Score)",
+  "metric_label": "สัดส่วนเงินเยียวยาต่อ GPP",
   "period_key": "period_2567",
-  "period_label": "2567 only",
-  "unit_label": "Score [0-1]",
+  "period_label": "เฉพาะปี 2567",
+  "unit_label": "ร้อยละของ GPP",
   "source_mode": "single_year",
   "unit_metadata": {
-    "primary_unit": "Score [0-1]",
+    "primary_unit": "ร้อยละของ GPP",
     "is_rate": true,
     "is_normalized_score": false
   },
   "legend": {
     "min": 0.0,
     "max": 0.18124393127373692,
-    "display_min": "0",
-    "display_max": "0.181244",
+    "display_min": "0.00",
+    "display_max": "0.18",
     "color_scheme": "OrRd"
   },
   "records": [
@@ -25,9 +25,11 @@
       "raw_value": 2.3155939381559137e-05,
       "normalized_score": 0.000127761184712917,
       "value": 2.3155939381559137e-05,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 58,
-      "normalized_value": 0.000127761184712917
+      "normalized_value": 0.000127761184712917,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "10",
@@ -36,9 +38,11 @@
       "raw_value": 0.00046566708444164325,
       "normalized_score": 0.0025692837336348407,
       "value": 0.00046566708444164325,
-      "display_value": "0.0005",
+      "display_value": "0.00",
       "rank_desc": 45,
-      "normalized_value": 0.0025692837336348407
+      "normalized_value": 0.0025692837336348407,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "71",
@@ -47,9 +51,11 @@
       "raw_value": 0.0007478188383341661,
       "normalized_score": 0.004126035189585013,
       "value": 0.0007478188383341661,
-      "display_value": "0.0007",
+      "display_value": "0.00",
       "rank_desc": 41,
-      "normalized_value": 0.004126035189585013
+      "normalized_value": 0.004126035189585013,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "46",
@@ -58,9 +64,11 @@
       "raw_value": 0.007804081368718432,
       "normalized_score": 0.04305844236479149,
       "value": 0.007804081368718432,
-      "display_value": "0.0078",
+      "display_value": "0.01",
       "rank_desc": 18,
-      "normalized_value": 0.04305844236479149
+      "normalized_value": 0.04305844236479149,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "62",
@@ -69,9 +77,11 @@
       "raw_value": 0.00201281491371092,
       "normalized_score": 0.01110555757406806,
       "value": 0.00201281491371092,
-      "display_value": "0.0020",
+      "display_value": "0.00",
       "rank_desc": 34,
-      "normalized_value": 0.01110555757406806
+      "normalized_value": 0.01110555757406806,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "40",
@@ -80,9 +90,11 @@
       "raw_value": 9.952810048080225e-05,
       "normalized_score": 0.000549138940991534,
       "value": 9.952810048080225e-05,
-      "display_value": "0.0001",
+      "display_value": "0.00",
       "rank_desc": 53,
-      "normalized_value": 0.000549138940991534
+      "normalized_value": 0.000549138940991534,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "22",
@@ -91,9 +103,11 @@
       "raw_value": 0.004307421191325119,
       "normalized_score": 0.023765878178947247,
       "value": 0.004307421191325119,
-      "display_value": "0.0043",
+      "display_value": "0.00",
       "rank_desc": 26,
-      "normalized_value": 0.023765878178947247
+      "normalized_value": 0.023765878178947247,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "24",
@@ -102,9 +116,11 @@
       "raw_value": 4.042661675902273e-05,
       "normalized_score": 0.00022305087113766843,
       "value": 4.042661675902273e-05,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 57,
-      "normalized_value": 0.00022305087113766843
+      "normalized_value": 0.00022305087113766843,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "20",
@@ -113,9 +129,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "18",
@@ -124,9 +142,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "36",
@@ -135,9 +155,11 @@
       "raw_value": 0.0022504969100122204,
       "normalized_score": 0.012416950428057327,
       "value": 0.0022504969100122204,
-      "display_value": "0.0023",
+      "display_value": "0.00",
       "rank_desc": 32,
-      "normalized_value": 0.012416950428057327
+      "normalized_value": 0.012416950428057327,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "86",
@@ -146,9 +168,11 @@
       "raw_value": 0.0043266818432715105,
       "normalized_score": 0.023872147403031237,
       "value": 0.0043266818432715105,
-      "display_value": "0.0043",
+      "display_value": "0.00",
       "rank_desc": 25,
-      "normalized_value": 0.023872147403031237
+      "normalized_value": 0.023872147403031237,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "57",
@@ -157,20 +181,24 @@
       "raw_value": 0.0010045860154989546,
       "normalized_score": 0.005542729118922635,
       "value": 0.0010045860154989546,
-      "display_value": "0.0010",
+      "display_value": "0.00",
       "rank_desc": 39,
-      "normalized_value": 0.005542729118922635
+      "normalized_value": 0.005542729118922635,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "province_name_en": "CHIANG MAI",
-      "raw_value": 0.0034550914349091924,
+      "raw_value": 0.003455091434909193,
       "normalized_score": 0.01906321172040176,
-      "value": 0.0034550914349091924,
-      "display_value": "0.0035",
+      "value": 0.003455091434909193,
+      "display_value": "0.00",
       "rank_desc": 29,
-      "normalized_value": 0.01906321172040176
+      "normalized_value": 0.01906321172040176,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "92",
@@ -179,9 +207,11 @@
       "raw_value": 2.302316518555674e-05,
       "normalized_score": 0.00012702861289619856,
       "value": 2.302316518555674e-05,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 59,
-      "normalized_value": 0.00012702861289619856
+      "normalized_value": 0.00012702861289619856,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "23",
@@ -190,9 +220,11 @@
       "raw_value": 0.0006873515309719034,
       "normalized_score": 0.0037924112887056088,
       "value": 0.0006873515309719034,
-      "display_value": "0.0007",
+      "display_value": "0.00",
       "rank_desc": 42,
-      "normalized_value": 0.0037924112887056088
+      "normalized_value": 0.0037924112887056088,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "63",
@@ -201,9 +233,11 @@
       "raw_value": 0.015574862355701324,
       "normalized_score": 0.08593315233368144,
       "value": 0.015574862355701324,
-      "display_value": "0.0156",
+      "display_value": "0.02",
       "rank_desc": 11,
-      "normalized_value": 0.08593315233368144
+      "normalized_value": 0.08593315233368144,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "26",
@@ -212,9 +246,11 @@
       "raw_value": 0.02512042955298521,
       "normalized_score": 0.138600114091794,
       "value": 0.02512042955298521,
-      "display_value": "0.0251",
+      "display_value": "0.03",
       "rank_desc": 6,
-      "normalized_value": 0.138600114091794
+      "normalized_value": 0.138600114091794,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "73",
@@ -223,9 +259,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "48",
@@ -234,9 +272,11 @@
       "raw_value": 0.007943726412941707,
       "normalized_score": 0.04382892357893138,
       "value": 0.007943726412941707,
-      "display_value": "0.0079",
+      "display_value": "0.01",
       "rank_desc": 16,
-      "normalized_value": 0.04382892357893138
+      "normalized_value": 0.04382892357893138,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "30",
@@ -245,9 +285,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "80",
@@ -256,9 +298,11 @@
       "raw_value": 0.0030547378283977164,
       "normalized_score": 0.01685429027570625,
       "value": 0.0030547378283977164,
-      "display_value": "0.0031",
+      "display_value": "0.00",
       "rank_desc": 31,
-      "normalized_value": 0.01685429027570625
+      "normalized_value": 0.01685429027570625,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "60",
@@ -267,9 +311,11 @@
       "raw_value": 0.005004911151946374,
       "normalized_score": 0.027614227504187936,
       "value": 0.005004911151946374,
-      "display_value": "0.0050",
+      "display_value": "0.01",
       "rank_desc": 23,
-      "normalized_value": 0.027614227504187936
+      "normalized_value": 0.027614227504187936,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "12",
@@ -278,9 +324,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "96",
@@ -289,9 +337,11 @@
       "raw_value": 0.18124393127373692,
       "normalized_score": 1.0,
       "value": 0.18124393127373692,
-      "display_value": "0.1812",
+      "display_value": "0.18",
       "rank_desc": 1,
-      "normalized_value": 1.0
+      "normalized_value": 1.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "55",
@@ -300,9 +350,11 @@
       "raw_value": 0.015901858036830672,
       "normalized_score": 0.08773732684496743,
       "value": 0.015901858036830672,
-      "display_value": "0.0159",
+      "display_value": "0.02",
       "rank_desc": 10,
-      "normalized_value": 0.08773732684496743
+      "normalized_value": 0.08773732684496743,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "38",
@@ -311,9 +363,11 @@
       "raw_value": 0.0002823074582421841,
       "normalized_score": 0.0015576105431955598,
       "value": 0.0002823074582421841,
-      "display_value": "0.0003",
+      "display_value": "0.00",
       "rank_desc": 50,
-      "normalized_value": 0.0015576105431955598
+      "normalized_value": 0.0015576105431955598,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "31",
@@ -322,9 +376,11 @@
       "raw_value": 0.0035133525215865513,
       "normalized_score": 0.01938466296165389,
       "value": 0.0035133525215865513,
-      "display_value": "0.0035",
+      "display_value": "0.00",
       "rank_desc": 28,
-      "normalized_value": 0.01938466296165389
+      "normalized_value": 0.01938466296165389,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "13",
@@ -333,9 +389,11 @@
       "raw_value": 0.00017466815146888426,
       "normalized_score": 0.0009637186207635217,
       "value": 0.00017466815146888426,
-      "display_value": "0.0002",
+      "display_value": "0.00",
       "rank_desc": 52,
-      "normalized_value": 0.0009637186207635217
+      "normalized_value": 0.0009637186207635217,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "77",
@@ -344,9 +402,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "25",
@@ -355,9 +415,11 @@
       "raw_value": 0.0005779108263389117,
       "normalized_score": 0.003188580286674976,
       "value": 0.0005779108263389117,
-      "display_value": "0.0006",
+      "display_value": "0.00",
       "rank_desc": 43,
-      "normalized_value": 0.003188580286674976
+      "normalized_value": 0.003188580286674976,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "94",
@@ -366,9 +428,11 @@
       "raw_value": 0.005866434258200937,
       "normalized_score": 0.032367617591238,
       "value": 0.005866434258200937,
-      "display_value": "0.0059",
+      "display_value": "0.01",
       "rank_desc": 21,
-      "normalized_value": 0.032367617591238
+      "normalized_value": 0.032367617591238,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "14",
@@ -377,9 +441,11 @@
       "raw_value": 0.0003372831080349073,
       "normalized_score": 0.0018609346291738773,
       "value": 0.0003372831080349073,
-      "display_value": "0.0003",
+      "display_value": "0.00",
       "rank_desc": 47,
-      "normalized_value": 0.0018609346291738773
+      "normalized_value": 0.0018609346291738773,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "56",
@@ -388,9 +454,11 @@
       "raw_value": 0.012244430776374347,
       "normalized_score": 0.06755774215623969,
       "value": 0.012244430776374347,
-      "display_value": "0.0122",
+      "display_value": "0.01",
       "rank_desc": 12,
-      "normalized_value": 0.06755774215623969
+      "normalized_value": 0.06755774215623969,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "82",
@@ -399,9 +467,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "93",
@@ -410,9 +480,11 @@
       "raw_value": 0.003849374214457885,
       "normalized_score": 0.02123863782585959,
       "value": 0.003849374214457885,
-      "display_value": "0.0038",
+      "display_value": "0.00",
       "rank_desc": 27,
-      "normalized_value": 0.02123863782585959
+      "normalized_value": 0.02123863782585959,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "66",
@@ -421,9 +493,11 @@
       "raw_value": 0.033235398603297765,
       "normalized_score": 0.18337385627053945,
       "value": 0.033235398603297765,
-      "display_value": "0.0332",
+      "display_value": "0.03",
       "rank_desc": 3,
-      "normalized_value": 0.18337385627053945
+      "normalized_value": 0.18337385627053945,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "65",
@@ -432,9 +506,11 @@
       "raw_value": 0.0022234966114561164,
       "normalized_score": 0.012267978275630744,
       "value": 0.0022234966114561164,
-      "display_value": "0.0022",
+      "display_value": "0.00",
       "rank_desc": 33,
-      "normalized_value": 0.012267978275630744
+      "normalized_value": 0.012267978275630744,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "76",
@@ -443,9 +519,11 @@
       "raw_value": 0.0013630257955182098,
       "normalized_score": 0.007520394122656721,
       "value": 0.0013630257955182098,
-      "display_value": "0.0014",
+      "display_value": "0.00",
       "rank_desc": 36,
-      "normalized_value": 0.007520394122656721
+      "normalized_value": 0.007520394122656721,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "67",
@@ -454,9 +532,11 @@
       "raw_value": 0.0014599670852641301,
       "normalized_score": 0.008055260526539274,
       "value": 0.0014599670852641301,
-      "display_value": "0.0015",
+      "display_value": "0.00",
       "rank_desc": 35,
-      "normalized_value": 0.008055260526539274
+      "normalized_value": 0.008055260526539274,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "54",
@@ -465,9 +545,11 @@
       "raw_value": 0.01718924914734534,
       "normalized_score": 0.0948404121812168,
       "value": 0.01718924914734534,
-      "display_value": "0.0172",
+      "display_value": "0.02",
       "rank_desc": 9,
-      "normalized_value": 0.0948404121812168
+      "normalized_value": 0.0948404121812168,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "83",
@@ -476,9 +558,11 @@
       "raw_value": 4.5312798671809104e-05,
       "normalized_score": 0.0002500100188368356,
       "value": 4.5312798671809104e-05,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 56,
-      "normalized_value": 0.0002500100188368356
+      "normalized_value": 0.0002500100188368356,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "44",
@@ -487,9 +571,11 @@
       "raw_value": 0.011071969506477933,
       "normalized_score": 0.06108877372426711,
       "value": 0.011071969506477933,
-      "display_value": "0.0111",
+      "display_value": "0.01",
       "rank_desc": 14,
-      "normalized_value": 0.06108877372426711
+      "normalized_value": 0.06108877372426711,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "49",
@@ -498,9 +584,11 @@
       "raw_value": 0.023973281159310522,
       "normalized_score": 0.1322708075841895,
       "value": 0.023973281159310522,
-      "display_value": "0.0240",
+      "display_value": "0.02",
       "rank_desc": 7,
-      "normalized_value": 0.1322708075841895
+      "normalized_value": 0.1322708075841895,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "58",
@@ -509,9 +597,11 @@
       "raw_value": 0.02836803154759719,
       "normalized_score": 0.15651851815524953,
       "value": 0.02836803154759719,
-      "display_value": "0.0284",
+      "display_value": "0.03",
       "rank_desc": 5,
-      "normalized_value": 0.15651851815524953
+      "normalized_value": 0.15651851815524953,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "35",
@@ -520,9 +610,11 @@
       "raw_value": 0.00341083069470356,
       "normalized_score": 0.018819006356423064,
       "value": 0.00341083069470356,
-      "display_value": "0.0034",
+      "display_value": "0.00",
       "rank_desc": 30,
-      "normalized_value": 0.018819006356423064
+      "normalized_value": 0.018819006356423064,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "95",
@@ -531,9 +623,11 @@
       "raw_value": 0.03322273048171406,
       "normalized_score": 0.18330396084565723,
       "value": 0.03322273048171406,
-      "display_value": "0.0332",
+      "display_value": "0.03",
       "rank_desc": 4,
-      "normalized_value": 0.18330396084565723
+      "normalized_value": 0.18330396084565723,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "45",
@@ -542,9 +636,11 @@
       "raw_value": 0.00785118950796288,
       "normalized_score": 0.04331835804259314,
       "value": 0.00785118950796288,
-      "display_value": "0.0079",
+      "display_value": "0.01",
       "rank_desc": 17,
-      "normalized_value": 0.04331835804259314
+      "normalized_value": 0.04331835804259314,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "85",
@@ -553,9 +649,11 @@
       "raw_value": 0.0011099292504836815,
       "normalized_score": 0.006123952634901356,
       "value": 0.0011099292504836815,
-      "display_value": "0.0011",
+      "display_value": "0.00",
       "rank_desc": 38,
-      "normalized_value": 0.006123952634901356
+      "normalized_value": 0.006123952634901356,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "21",
@@ -564,9 +662,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "70",
@@ -575,9 +675,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "16",
@@ -586,20 +688,24 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "52",
       "province_name_th": "ลำปาง",
       "province_name_en": "LAMPANG",
-      "raw_value": 0.01898261164114008,
-      "normalized_score": 0.10473515724214898,
-      "value": 0.01898261164114008,
-      "display_value": "0.0190",
+      "raw_value": 0.018982611641140082,
+      "normalized_score": 0.10473515724214899,
+      "value": 0.018982611641140082,
+      "display_value": "0.02",
       "rank_desc": 8,
-      "normalized_value": 0.10473515724214898
+      "normalized_value": 0.10473515724214899,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "51",
@@ -608,9 +714,11 @@
       "raw_value": 0.005090707547415185,
       "normalized_score": 0.02808760277731215,
       "value": 0.005090707547415185,
-      "display_value": "0.0051",
+      "display_value": "0.01",
       "rank_desc": 22,
-      "normalized_value": 0.02808760277731215
+      "normalized_value": 0.02808760277731215,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "42",
@@ -619,9 +727,11 @@
       "raw_value": 0.006356305204928231,
       "normalized_score": 0.035070444346785634,
       "value": 0.006356305204928231,
-      "display_value": "0.0064",
+      "display_value": "0.01",
       "rank_desc": 19,
-      "normalized_value": 0.035070444346785634
+      "normalized_value": 0.035070444346785634,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "33",
@@ -630,9 +740,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "47",
@@ -641,9 +753,11 @@
       "raw_value": 0.0002611692594837253,
       "normalized_score": 0.0014409820932943422,
       "value": 0.0002611692594837253,
-      "display_value": "0.0003",
+      "display_value": "0.00",
       "rank_desc": 51,
-      "normalized_value": 0.0014409820932943422
+      "normalized_value": 0.0014409820932943422,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "90",
@@ -652,9 +766,11 @@
       "raw_value": 0.0008477801950218894,
       "normalized_score": 0.004677564589688067,
       "value": 0.0008477801950218894,
-      "display_value": "0.0008",
+      "display_value": "0.00",
       "rank_desc": 40,
-      "normalized_value": 0.004677564589688067
+      "normalized_value": 0.004677564589688067,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "91",
@@ -663,9 +779,11 @@
       "raw_value": 0.00035282665528786443,
       "normalized_score": 0.001946695002741814,
       "value": 0.00035282665528786443,
-      "display_value": "0.0004",
+      "display_value": "0.00",
       "rank_desc": 46,
-      "normalized_value": 0.001946695002741814
+      "normalized_value": 0.001946695002741814,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "11",
@@ -674,9 +792,11 @@
       "raw_value": 9.93458086649591e-05,
       "normalized_score": 0.0005481331593658428,
       "value": 9.93458086649591e-05,
-      "display_value": "0.0001",
+      "display_value": "0.00",
       "rank_desc": 54,
-      "normalized_value": 0.0005481331593658428
+      "normalized_value": 0.0005481331593658428,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "75",
@@ -685,9 +805,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "74",
@@ -696,9 +818,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "27",
@@ -707,9 +831,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "19",
@@ -718,9 +844,11 @@
       "raw_value": 6.034727162339073e-05,
       "normalized_score": 0.00033296161255875014,
       "value": 6.034727162339073e-05,
-      "display_value": "0.0001",
+      "display_value": "0.00",
       "rank_desc": 55,
-      "normalized_value": 0.00033296161255875014
+      "normalized_value": 0.00033296161255875014,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "17",
@@ -729,9 +857,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "64",
@@ -740,9 +870,11 @@
       "raw_value": 0.09403778803198656,
       "normalized_score": 0.5188465476946597,
       "value": 0.09403778803198656,
-      "display_value": "0.0940",
+      "display_value": "0.09",
       "rank_desc": 2,
-      "normalized_value": 0.5188465476946597
+      "normalized_value": 0.5188465476946597,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "72",
@@ -751,20 +883,24 @@
       "raw_value": 0.0003160803325723629,
       "normalized_score": 0.0017439498820789724,
       "value": 0.0003160803325723629,
-      "display_value": "0.0003",
+      "display_value": "0.00",
       "rank_desc": 49,
-      "normalized_value": 0.0017439498820789724
+      "normalized_value": 0.0017439498820789724,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "84",
       "province_name_th": "สุราษฎร์ธานี",
       "province_name_en": "SURAT THANI",
-      "raw_value": 0.000494222788586037,
-      "normalized_score": 0.0027268377214771447,
-      "value": 0.000494222788586037,
-      "display_value": "0.0005",
+      "raw_value": 0.0004942227885860371,
+      "normalized_score": 0.002726837721477145,
+      "value": 0.0004942227885860371,
+      "display_value": "0.00",
       "rank_desc": 44,
-      "normalized_value": 0.0027268377214771447
+      "normalized_value": 0.002726837721477145,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "32",
@@ -773,9 +909,11 @@
       "raw_value": 0.006308865996765481,
       "normalized_score": 0.034808702020687546,
       "value": 0.006308865996765481,
-      "display_value": "0.0063",
+      "display_value": "0.01",
       "rank_desc": 20,
-      "normalized_value": 0.034808702020687546
+      "normalized_value": 0.034808702020687546,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "43",
@@ -784,9 +922,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "39",
@@ -795,9 +935,11 @@
       "raw_value": 0.004596459590174419,
       "normalized_score": 0.025360626189642063,
       "value": 0.004596459590174419,
-      "display_value": "0.0046",
+      "display_value": "0.00",
       "rank_desc": 24,
-      "normalized_value": 0.025360626189642063
+      "normalized_value": 0.025360626189642063,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "15",
@@ -806,9 +948,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "37",
@@ -817,9 +961,11 @@
       "raw_value": 0.0003171668260681669,
       "normalized_score": 0.0017499445296689272,
       "value": 0.0003171668260681669,
-      "display_value": "0.0003",
+      "display_value": "0.00",
       "rank_desc": 48,
-      "normalized_value": 0.0017499445296689272
+      "normalized_value": 0.0017499445296689272,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "41",
@@ -828,9 +974,11 @@
       "raw_value": 0.011930596284857693,
       "normalized_score": 0.06582618353625665,
       "value": 0.011930596284857693,
-      "display_value": "0.0119",
+      "display_value": "0.01",
       "rank_desc": 13,
-      "normalized_value": 0.06582618353625665
+      "normalized_value": 0.06582618353625665,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "53",
@@ -839,9 +987,11 @@
       "raw_value": 0.00944728373160788,
       "normalized_score": 0.05212468999769944,
       "value": 0.00944728373160788,
-      "display_value": "0.0094",
+      "display_value": "0.01",
       "rank_desc": 15,
-      "normalized_value": 0.05212468999769944
+      "normalized_value": 0.05212468999769944,
+      "administrative_gap": false,
+      "data_flag": null
     },
     {
       "province_code": "61",
@@ -850,9 +1000,11 @@
       "raw_value": 0.0,
       "normalized_score": 0.0,
       "value": 0.0,
-      "display_value": "0.0000",
+      "display_value": "0.00",
       "rank_desc": 60,
-      "normalized_value": 0.0
+      "normalized_value": 0.0,
+      "administrative_gap": true,
+      "data_flag": "impact_no_relief"
     },
     {
       "province_code": "34",
@@ -861,9 +1013,11 @@
       "raw_value": 0.00135228258462387,
       "normalized_score": 0.00746111925028533,
       "value": 0.00135228258462387,
-      "display_value": "0.0014",
+      "display_value": "0.00",
       "rank_desc": 37,
-      "normalized_value": 0.00746111925028533
+      "normalized_value": 0.00746111925028533,
+      "administrative_gap": false,
+      "data_flag": null
     }
   ],
   "rankings": {
@@ -872,7 +1026,7 @@
         "province_code": "96",
         "province_name_th": "นราธิวาส",
         "value": 0.18124393127373692,
-        "display_value": "0.1812",
+        "display_value": "0.18",
         "rank_desc": 1,
         "province_name_en": "NARATHIWAT"
       },
@@ -880,7 +1034,7 @@
         "province_code": "64",
         "province_name_th": "สุโขทัย",
         "value": 0.09403778803198656,
-        "display_value": "0.0940",
+        "display_value": "0.09",
         "rank_desc": 2,
         "province_name_en": "SUKHOTHAI"
       },
@@ -888,7 +1042,7 @@
         "province_code": "66",
         "province_name_th": "พิจิตร",
         "value": 0.033235398603297765,
-        "display_value": "0.0332",
+        "display_value": "0.03",
         "rank_desc": 3,
         "province_name_en": "PHICHIT"
       },
@@ -896,7 +1050,7 @@
         "province_code": "95",
         "province_name_th": "ยะลา",
         "value": 0.03322273048171406,
-        "display_value": "0.0332",
+        "display_value": "0.03",
         "rank_desc": 4,
         "province_name_en": "YALA"
       },
@@ -904,7 +1058,7 @@
         "province_code": "58",
         "province_name_th": "แม่ฮ่องสอน",
         "value": 0.02836803154759719,
-        "display_value": "0.0284",
+        "display_value": "0.03",
         "rank_desc": 5,
         "province_name_en": "MAE HONG SON"
       },
@@ -912,7 +1066,7 @@
         "province_code": "26",
         "province_name_th": "นครนายก",
         "value": 0.02512042955298521,
-        "display_value": "0.0251",
+        "display_value": "0.03",
         "rank_desc": 6,
         "province_name_en": "NAKHON NAYOK"
       },
@@ -920,15 +1074,15 @@
         "province_code": "49",
         "province_name_th": "มุกดาหาร",
         "value": 0.023973281159310522,
-        "display_value": "0.0240",
+        "display_value": "0.02",
         "rank_desc": 7,
         "province_name_en": "MUKDAHAN"
       },
       {
         "province_code": "52",
         "province_name_th": "ลำปาง",
-        "value": 0.01898261164114008,
-        "display_value": "0.0190",
+        "value": 0.018982611641140082,
+        "display_value": "0.02",
         "rank_desc": 8,
         "province_name_en": "LAMPANG"
       },
@@ -936,7 +1090,7 @@
         "province_code": "54",
         "province_name_th": "แพร่",
         "value": 0.01718924914734534,
-        "display_value": "0.0172",
+        "display_value": "0.02",
         "rank_desc": 9,
         "province_name_en": "PHRAE"
       },
@@ -944,7 +1098,7 @@
         "province_code": "55",
         "province_name_th": "น่าน",
         "value": 0.015901858036830672,
-        "display_value": "0.0159",
+        "display_value": "0.02",
         "rank_desc": 10,
         "province_name_en": "NAN"
       }
@@ -954,7 +1108,7 @@
         "province_code": "12",
         "province_name_th": "นนทบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "NONTHABURI"
       },
@@ -962,7 +1116,7 @@
         "province_code": "15",
         "province_name_th": "อ่างทอง",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "ANG THONG"
       },
@@ -970,7 +1124,7 @@
         "province_code": "16",
         "province_name_th": "ลพบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "LOP BURI"
       },
@@ -978,7 +1132,7 @@
         "province_code": "17",
         "province_name_th": "สิงห์บุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "SING BURI"
       },
@@ -986,7 +1140,7 @@
         "province_code": "18",
         "province_name_th": "ชัยนาท",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "CHAI NAT"
       },
@@ -994,7 +1148,7 @@
         "province_code": "20",
         "province_name_th": "ชลบุรี",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "CHON BURI"
       },
@@ -1002,7 +1156,7 @@
         "province_code": "21",
         "province_name_th": "ระยอง",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "RAYONG"
       },
@@ -1010,7 +1164,7 @@
         "province_code": "27",
         "province_name_th": "สระแก้ว",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "SA KAEO"
       },
@@ -1018,7 +1172,7 @@
         "province_code": "30",
         "province_name_th": "นครราชสีมา",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "NAKHON RATCHASIMA"
       },
@@ -1026,7 +1180,7 @@
         "province_code": "33",
         "province_name_th": "ศรีสะเกษ",
         "value": 0.0,
-        "display_value": "0.0000",
+        "display_value": "0.00",
         "rank_desc": 60,
         "province_name_en": "SI SA KET"
       }

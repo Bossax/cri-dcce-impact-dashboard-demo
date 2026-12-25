@@ -1,33 +1,15 @@
 {
   "metric_key": "tambon_deaths",
-  "metric_label": "Tambon Deaths",
+  "metric_label": "จำนวนผู้เสียชีวิต",
   "period_key": "period_2561_2567",
-  "period_label": "2561–2567 average",
-  "unit_label": "Annual deaths",
+  "period_label": "ค่าเฉลี่ยปี 2561–2567",
+  "unit_label": "คนต่อปี",
   "source_mode": "average_window",
   "records": [
     {
       "subdistrict_code": "500503",
       "subdistrict_name_th": "ลวงเหนือ",
       "district_name_th": "ดอยสะเก็ด",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502501",
-      "subdistrict_name_th": "บ้านจันทร์",
-      "district_name_th": "กัลยาณิวัฒนา",
-      "province_code": "50",
-      "province_name_th": "เชียงใหม่",
-      "value": 0.0,
-      "display_value": "0"
-    },
-    {
-      "subdistrict_code": "502502",
-      "subdistrict_name_th": "แม่แดด",
-      "district_name_th": "กัลยาณิวัฒนา",
       "province_code": "50",
       "province_name_th": "เชียงใหม่",
       "value": 0.0,
@@ -113,6 +95,24 @@
       "province_name_th": "เชียงราย",
       "value": 0.0,
       "display_value": "0"
+    },
+    {
+      "subdistrict_code": "502501",
+      "subdistrict_name_th": "บ้านจันทร์",
+      "district_name_th": "กัลยาณิวัฒนา",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
+    },
+    {
+      "subdistrict_code": "502502",
+      "subdistrict_name_th": "แม่แดด",
+      "district_name_th": "กัลยาณิวัฒนา",
+      "province_code": "50",
+      "province_name_th": "เชียงใหม่",
+      "value": null,
+      "display_value": "ไม่มีข้อมูลผลกระทบในรายงาน ปภ."
     }
   ],
   "rankings": {
@@ -120,22 +120,6 @@
       {
         "subdistrict_code": "500503",
         "subdistrict_name_th": "ลวงเหนือ",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 1,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
-        "subdistrict_code": "502501",
-        "subdistrict_name_th": "บ้านจันทร์",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 1,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
-        "subdistrict_code": "502502",
-        "subdistrict_name_th": "แม่แดด",
         "value": 0.0,
         "display_value": "0",
         "rank_desc": 1,
@@ -192,6 +176,22 @@
       {
         "subdistrict_code": "571005",
         "subdistrict_name_th": "ท่าก๊อ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 1,
+        "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "571202",
+        "subdistrict_name_th": "แม่ต๋ำ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 1,
+        "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "571204",
+        "subdistrict_name_th": "เม็งราย",
         "value": 0.0,
         "display_value": "0",
         "rank_desc": 1,
@@ -208,22 +208,6 @@
         "province_name_th": "เชียงใหม่"
       },
       {
-        "subdistrict_code": "502501",
-        "subdistrict_name_th": "บ้านจันทร์",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 1,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
-        "subdistrict_code": "502502",
-        "subdistrict_name_th": "แม่แดด",
-        "value": 0.0,
-        "display_value": "0",
-        "rank_desc": 1,
-        "province_name_th": "เชียงใหม่"
-      },
-      {
         "subdistrict_code": "502503",
         "subdistrict_name_th": "แจ่มหลวง",
         "value": 0.0,
@@ -274,6 +258,22 @@
       {
         "subdistrict_code": "571005",
         "subdistrict_name_th": "ท่าก๊อ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 1,
+        "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "571202",
+        "subdistrict_name_th": "แม่ต๋ำ",
+        "value": 0.0,
+        "display_value": "0",
+        "rank_desc": 1,
+        "province_name_th": "เชียงราย"
+      },
+      {
+        "subdistrict_code": "571204",
+        "subdistrict_name_th": "เม็งราย",
         "value": 0.0,
         "display_value": "0",
         "rank_desc": 1,
